@@ -1,0 +1,745 @@
+Tanggal,Orderan,Qty,Harga,Total,Sumber_Sheet
+01/06/2026,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,3.0,70000.0,210000,JUNI
+,Banana Nugget ,2.0,30000.0,60000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Nugget ,1.0,47500.0,47500,JUNI
+02/06/2026,Banana Nugget,1.0,23866,23866.0,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000,JUNI
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,JUNI
+,Banana Cake Choco ,1.0,80000.0,80000,JUNI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,JUNI
+,Banana Nugget,2.0,47000,47000.0,JUNI
+,Banana Cake  Original,1.0,60000,60000.0,JUNI
+03/06/2026,Banana Strudel Choco ,1.0,60000.0,60000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Hampers Rahayu ,1.0,170000,170000.0,JUNI
+,Banana  Strudel Choco,1.0,60000.0,60000,JUNI
+04/06/2026,Banana Strudel Choco + Card ,4.0,70000,280000.0,JUNI
+,Banana Cake Original ,10.0,72000,720000.0,JUNI
+,Sekar Hampers,2.0,175000.0,350000.0,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JUNI
+,Ayu Hampers,1.0,145000.0,145000.0,JUNI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000.0,JUNI
+05/06/2026,Banana Strudel Choco Cheese,1.0,70000,70000.0,JUNI
+,Banana Strudel Choco cheese,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JUNI
+06/06/2026,Ayu Hampers,1.0,145000.0,145000.0,JUNI
+,Banana Cake Cheese ,3.0,80000.0,240000,JUNI
+,Banana Choco Cheeese,4.0,70000.0,280000.0,JUNI
+,Banaa Cake Choco ,3.0,60000.0,180000,JUNI
+,Banana Nugget Choco Cheese ,1.0,25000.0,25000.0,JUNI
+07/07/2026,Banana Strudel Choco ,4.0,60000.0,240000,JUNI
+,Sekar Hampers,2.0,180000.0,360000.0,JUNI
+,Rahayu Hampers,3.0,175000.0,525000,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000,JUNI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JUNI
+,Ayu Hampers,1.0,150000.0,150000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Ayu Hampers,1.0,150000,150000.0,JUNI
+,Bannaa Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese + Card ,4.0,80000.0,320000,JUNI
+08/06/2026,Banana Strudel Choco  ,1.0,60000.0,60000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco Cheese  ,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco ,1.0,60000.0,60000.0,JUNI
+,Banana Strudel Choco Cheese + Card ,5.0,80000.0,400000,JUNI
+,Rahayu Hampers,1.0,175000.0,175000.0,JUNI
+,Banana Strudel Choco Cheese + Card ,2.0,80000.0,160000,JUNI
+,Rahayu Hampers ,1.0,175000.0,175000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,4.0,70000.0,280000,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000,JUNI
+,Ayu Hampers,2.0,150000.0,300000.0,JUNI
+,Ayu Hampers,4.0,150000.0,600000,JUNI
+09/06/2026,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Nugget ,1.0,21089.0,21089.0,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000.0,JUNI
+,Banana Strudel Choco Cheese + Card ,1.0,80000.0,80000,JUNI
+,Ayu Hampers,2.0,150000.0,300000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Nugget Choco Almond,1.0,30000.0,30000.0,JUNI
+,Banana Nugget Choco ,2.0,60000.0,120000.0,JUNI
+,Banana Nugget Chocolate,1.0,20000.0,20000.0,JUNI
+10/06/2026,Banana Nugget Choco Cheese ,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco ,40.0,60000,2400000.0,JUNI
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,JUNI
+,Ayu Hampers,1.0,150000.0,150000.0,JUNI
+,Rahayu Hampers,1.0,175000.0,175000,JUNI
+,Rahayu Hampers ,1.0,175000.0,175000,JUNI
+,Ayu Hampers,3.0,150000.0,450000,JUNI
+,Ayu Hampers,1.0,150000,150000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco Cheese + Card ,3.0,80000.0,240000,JUNI
+,Bananan Strudel Choco Cheese,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco + Card ,3.0,70000.0,210000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000.0,JUNI
+11/06/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco  ,1.0,60000.0,60000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,4.0,70000.0,280000,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000,JUNI
+,Ayu Hampers,2.0,150000.0,300000.0,JUNI
+,Ayu Hampers,1.0,150000.0,150000.0,JUNI
+,Rahayu Hampers ,1.0,175000.0,175000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,4.0,70000.0,280000,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000,JUNI
+,Ayu Hampers,2.0,150000.0,300000.0,JUNI
+,Ayu Hampers,1.0,150000.0,150000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+12/06/2026,Banana Nugget ,1.0,21089.0,21089.0,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000.0,JUNI
+,Banana Strudel Choco Cheese + Card ,1.0,80000.0,80000,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000,JUNI
+,Ayu Hampers,2.0,150000.0,300000.0,JUNI
+,Ayu Hampers,1.0,150000.0,150000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Sekar Hampers,2.0,180000.0,360000.0,JUNI
+,Rahayu Hampers,3.0,175000.0,525000,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000,JUNI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JUNI
+,Ayu Hampers,1.0,150000.0,150000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Rahayu Hampers ,1.0,175000.0,175000,JUNI
+,Ayu Hampers,3.0,150000.0,450000,JUNI
+,Ayu Hampers,1.0,150000,150000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco Cheese + Card ,3.0,80000.0,240000,JUNI
+13/06/2026,Bananan Strudel Choco Cheese,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco + Card ,3.0,70000.0,210000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Nugget ,1.0,21089.0,21089.0,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000.0,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco  ,1.0,60000.0,60000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+14/06/2026,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,4.0,70000.0,280000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Ayu Hampers,1.0,150000,150000.0,JUNI
+,Bannaa Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese + Card ,4.0,80000.0,320000,JUNI
+,Banana Strudel Choco  ,1.0,60000.0,60000,JUNI
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,JUNI
+,Banana Nugget,2.0,47000,47000.0,JUNI
+,Banana Cake  Original,1.0,60000,60000.0,JUNI
+,Banana Strudel Choco ,1.0,60000.0,60000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Ayu Hampers,3.0,150000.0,450000,JUNI
+,Ayu Hampers,1.0,150000,150000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000.0,JUNI
+15/06/2026,Banana Strudel Choco Cheese + Card ,3.0,80000.0,240000,JUNI
+,Bananan Strudel Choco Cheese,2.0,70000.0,140000.0,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Nugget ,1.0,21089.0,21089.0,JUNI
+,Banana Strudel Choco ,2.0,60000.0,120000.0,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Ayu Hampers ,1.0,150000.0,150000.0,JUNI
+16/06/2026,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco ,1.0,- ,-,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Nugget Tiramisu Almond,1.0,30000.0,30000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Nugget Tiramisu Chocochip,1.0,27000.0,27000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Cake Ori ,1.0,60000.0,60000,JUNI
+,Banana Cake Cheese ,1.0,80000.0,80000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco  ,1.0,60000.0,60000,JUNI
+,Banana Nugget Tiramisu Choco Oreo,1.0,30000.0,30000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese (Rp70.000),3.0,70000.0,210000,JUNI
+,Banana Strudel Choco Cheese (Rp70.000),2.0,70000.0,140000,JUNI
+,Sekar Hampers,1.0,180000.0,180000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+17/06/2026,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco  ,1.0,60000.0,60000,JUNI
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+18/06/2026,Banana Nugget ,2.0,30000.0,60000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000.0,JUNI
+,Rahayu Hampers ,1.0,175000.0,175000,JUNI
+,Ayu Hampers,3.0,150000.0,450000,JUNI
+,Ayu Hampers,1.0,150000,150000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000.0,JUNI
+19/06/2026,Banana Strudel Choco Cheese + Card ,3.0,80000.0,240000,JUNI
+,Banana Strudel Choco + Card ,5.0,70000.0,350000,JUNI
+,Banana Cake Cheese ,1.0,80000.0,80000.0,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+20/06/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Nugget ,2.0,30000.0,60000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+22/06/2026,Banana Nugget Vanilla ,1.0,20000,20000.0,JUNI
+,Banana Nugget Tiramisu ,1.0,20000,20000.0,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000,70000.0,JUNI
+,Banana strudel Choco Cheese ,2.0,70000.0,140000.0,JUNI
+,Banana strudel choco cheese,1.0,70000.0,70000.0,JUNI
+,Banna Cake Ori,1.0,60000.0,60000.0,JUNI
+23/06/2026,Banana Nugget Tiramisu,1.0,20000.0,20000.0,JUNI
+,Banana Strudel Choco,2.0,60000.0,120000,JUNI
+,Banana Strudel Choco,1.0,60000.0,60000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+24/06/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000.0,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Nugget ,2.0,30000.0,60000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+25/06/2026,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+26/06/2026,Banana Strudel Choco  ,1.0,60000.0,60000,JUNI
+,Banana Nugget Triamisu Choco Cheese,1.0,27000.0,27000,JUNI
+,Banana Nugget Tiramisu Cheese,1.0,27000.0,27000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+27/06/2026,Banana Strudel Choco cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JUNI
+01/07/2026,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+,Banana Strudel Choco  ,4.0,60000.0,240000,JULI
+,Banana Cake Choco,1.0,80000.0,80000,JULI
+,Banana Strudel Choco,3.0,60000.0,180000,JULI
+,Banana Nugget Vanilla ,2.0,20000.0,40000,JULI
+02/07/2026,Banana Nugget Tiramisu Chocochip,1.0,27000.0,27000,JULI
+,Banana Nugget Vanilla ,2.0,20000.0,40000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,JULI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+03/07/2026,Banana Strudel Choco,2.0,60000.0,120000,JULI
+,Banana Cake Pcs,100.0,3500.0,350000,JULI
+,Banana Cake Ori,1.0,60000.0,60000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+,Banana Strudel Cheese Nutella,1.0,80000.0,80000,JULI
+,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Strudel Cheese Nutella,2.0,80000.0,160000,JULI
+,Banana Strudel Choco ,3.0,60000.0,180000,JULI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JULI
+04/07/2026,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Strudel Choco ,4.0,60000.0,240000,JULI
+,Banana Cake Ori ,2.0,60000.0,120000,JULI
+,Banana Strudel Peanut Nutella,1.0,85000.0,85000,JULI
+,Banana Strudel Choco,2.0,60000.0,120000,JULI
+,Banana Strudel Cheese Nutella ,2.0,80000.0,80000,JULI
+,Banana Strudel Choco,1.0,60000.0,60000,JULI
+05/07/2026,Banana Cake Cheese,2.0,80000.0,160000,JULI
+,Banana Cake Original,2.0,60000.0,120000,JULI
+,Banana Strudel Cheese Nutella ,1.0,80000.0,80000,JULI
+,Banana Strudel Choco Cheese ,3.0,70000.0,210000,JULI
+,Banana Strudel Choco,2.0,60000.0,120000,JULI
+,Banana Strudel Cheese Nutella ,1.0,80000.0,80000,JULI
+,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+06/07/2026,Banana Strudel Choco,1.0,60000.0,60000,JULI
+,Banana Strudel Peanut Nutella ,1.0,85000.0,85000,JULI
+,Banana Strudel Cheese Nutella ,1.0,80000.0,80000.0,JULI
+,Banana Strudel Choco ,3.0,60000.0,180000,JULI
+,Banana Nugget Choco Cheese ,1.0,27000.0,27000,JULI
+07/07/2026,Banana Nugget Tiramisu Chocochip,2.0,27000.0,54000,JULI
+,Banana Strudel Cheese Nutella ,1.0,80000.0,80000,JULI
+,Banana Nugget Vanilla ,1.0,20000.0,20000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+08/07/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+,Banana Strudel Peanut Nutella ,1.0,85000.0,85000,JULI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+09/07/2026,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Strudel Cheese Nutella ,3.0,80000.0,240000,JULI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JULI
+,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+10/07/2026,Banana Strudel Choco ,3.0,60000.0,180000,JULI
+,Banana Strudel Peanut Nutella ,2.0,85000.0,170000,JULI
+,Banana Strudel Choco,2.0,60000.0,120000,JULI
+,Banana Nugget Palm Sugar,3.0,20000.0,60000,JULI
+11/07/2026,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+,Banana Strudel Cheese Nutella ,1.0,90000.0,90000,JULI
+,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+,Banana Nugget Choco  ,1.0,20000.0,20000,JULI
+12/07/2026,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Strudel Cheese Nutella ,1.0,90000.0,90000,JULI
+,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,JULI
+,Banana Nugget Choco Cheese ,1.0,27000.0,27000,JULI
+13/07/2026,Banana Strudel Choco Cheese ,3.0,70000.0,210000,JULI
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,JULI
+14/07/2026,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JULI
+,Banana Nugget Greentea ,1.0,20000.0,20000,JULI
+,Banana Nugget Vanilla Palm Sugar,1.0,25000.0,25000,JULI
+15/07/2026,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JULI
+,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,JULI
+,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+,Banana Nugget Original,1.0,15000.0,15000,JULI
+16/07/2026,Banana Cake Choco,2.0,80000.0,160000,JULI
+,Banana Cake Cheese,3.0,80000.0,240000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+17/07/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+18/07/2026,Banana Nugget Vanilla ,1.0,20000.0,20000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+19/07/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+,Banana Strudel Peanut Nutella,1.0,95000.0,95000,JULI
+,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+,Banana Cake Original,2.0,60000.0,120000,JULI
+20/07/2026,Banana Strudel Choco Cheese ,3.0,70000.0,210000,JULI
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+21/07/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+,Banana Strudel Cheese Nutella ,1.0,90000.0,90000,JULI
+,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+22/07/2026,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,JULI
+23/07/2026,Banana Nugget Choco  ,1.0,20000.0,20000,JULI
+,Banana Strudel Choco ,3.0,60000.0,180000,JULI
+,Banana Nugget Original,2.0,15000.0,30000,JULI
+24/07/2026,Banana Cake Ori,3.0,60000.0,180000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+,Banana Strudel Cheese Nutella ,1.0,90000.0,90000,JULI
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,JULI
+,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Strudel Choco ,3.0,60000.0,180000,JULI
+25/07/2026,Banana Cake Pcs,40.0,3500.0,140000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+26/07/2026,Banana Strudel Choco ,3.0,60000.0,180000,JULI
+,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JULI
+27/07/2026,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Pudding Original ,6.0,30000.0,180000,JULI
+,Banana Pudding Brownies,3.0,40000.0,120000,JULI
+,Banana Pudding Ube,2.0,35000.0,70000,JULI
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,JULI
+,Banana Cake Choco,2.0,80000.0,160000,JULI
+,Banana Strudel Choco,2.0,60000.0,120000,JULI
+28/07/2026,Banana Nugget Vanilla ,2.0,20000.0,40000,JULI
+,Banana Nugget Tiramisu Chocochip,1.0,27000.0,27000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+,Banana Nugget Vanilla ,3.0,20000.0,60000,JULI
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,JULI
+29/07/2026,Banana Strudel Choco ,2.0,60000.0,120000,JULI
+,Banana Strudel Choco ,3.0,60000.0,180000,JULI
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,JULI
+30/07/2026,Banana Strudel Choco Cheese ,3.0,70000.0,210000,JULI
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,JULI
+,Banana Strudel Choco ,3.0,60000.0,180000,JULI
+31/07/2026,Banana Strudel Choco ,4.0,60000.0,240000,JULI
+,Banana Strudel Choco ,1.0,60000.0,60000,JULI
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,JULI
+01/08/2026,Banana Strudel Choco Cheese,2.0,70000.0,140000,AGUSTUS
+,Banana Nugget Palm Sugar,2.0,20000.0,40000,AGUSTUS
+03/08/2026,Banana Strudel Choco  ,1.0,60000.0,60000,AGUSTUS
+,Banana Strudel Choco ,1.0,60000.0,60000,AGUSTUS
+,Banana Strudel Cheese Nutella,1.0,90000.0,90000,AGUSTUS
+04/08/2026,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,AGUSTUS
+,Banana Strudel Choco Cheese,3.0,70000.0,70000,AGUSTUS
+,Extra Paperbag ,1.0,4000.0,4000,AGUSTUS
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,AGUSTUS
+,Banana Nugget Greentea Oreo ,1.0,30000.0,30000,AGUSTUS
+05/08/2026,Banana Strudel Choco Cheese,2.0,70000.0,140000,AGUSTUS
+,Banana Strudel Choco ,1.0,60000.0,60000,AGUSTUS
+,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,AGUSTUS
+,Banana Cake Ori ,1.0,60000.0,60000,AGUSTUS
+,Banana Strudel Choco ,2.0,60000.0,120000,AGUSTUS
+,Banana Cake Choco ,2.0,80000.0,160000,AGUSTUS
+06/08/2026,Banana Strudel Cheese Nutella,3.0,90000.0,270000,AGUSTUS
+,Banana Strudel Peanut Nutella ,1.0,95000.0,190000,AGUSTUS
+,Banana Strudel Choco ,1.0,60000.0,60000,AGUSTUS
+,Extra Paperbag ,2.0,4000.0,8000,AGUSTUS
+07/08/2026,Banana Pudding Ori ,2.0,30000.0,60000,AGUSTUS
+,Banana Pudding Ube,1.0,35000.0,35000,AGUSTUS
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,AGUSTUS
+,Banana Strudel Choco  ,2.0,60000.0,60000,AGUSTUS
+08/08/2026,Banana Strudel Choco ,4.0,60000.0,240000,AGUSTUS
+,Banana Strudel Cheese Nutella,2.0,90000.0,180000,AGUSTUS
+,Banana Strudel Peanut Nutella ,3.0,95000.0,285000,AGUSTUS
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,AGUSTUS
+10/08/2026,Banana Strudel Choco ,1.0,60000.0,60000,AGUSTUS
+,Banana Cake Choco ,1.0,80000.0,80000,AGUSTUS
+,Banana Strudel Cheese Nutella,2.0,90000.0,90000,AGUSTUS
+,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,AGUSTUS
+,Banana Strudel Choco Cheese,4.0,70000.0,280000,AGUSTUS
+11/08/2026,Banana Strudel Choco  ,1.0,60000.0,60000,AGUSTUS
+,Banana Cake Pcs,100.0,3500.0,350000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,81000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,1.0,81000.0,81000,AGUSTUS
+12/08/2026,Banana Cake Original ,1.0,60000.0,60000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,1.0,81000.0,243000,AGUSTUS
+,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar ,1.0,81000.0,81000,AGUSTUS
+13/08/2026,Banana Strudel Palm Cinnamon  ,1.0,55000.0,110000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,3.0,81000.0,243000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,162000,AGUSTUS
+14/08/2026,Banana Strudel Cheese Nutella ,3.0,90000.0,90000,AGUSTUS
+,Banana Strudel Choco ,2.0,60000.0,120000,AGUSTUS
+,Banana Strudel Choco Cheese ,3.0,70000.0,630000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,1.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,1.0,81000.0,81000,AGUSTUS
+15/08/2026,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,AGUSTUS
+,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,AGUSTUS
+,Banana Strudel Cheese Nutella ,1.0,90000.0,90000,AGUSTUS
+,Banana Strudel Choco ,1.0,60000.0,60000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,2.0,81000.0,162000,AGUSTUS
+17/08/2026,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,1.0,81000.0,162000,AGUSTUS
+,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar ,1.0,81000.0,81000,AGUSTUS
+,Banana Strudel Palm Cinnamon,1.0,55000.0,110000,AGUSTUS
+,Banana Nugget Original,1.0,15000.0,15000,AGUSTUS
+,Banana Nugget Tiramisu Original,1.0,20000.0,40000,AGUSTUS
+18/08/2026,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,1.0,81000.0,81000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,1.0,81000.0,81000,AGUSTUS
+,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar ,2.0,81000.0,81000,AGUSTUS
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,AGUSTUS
+19/08/2026,Banana Strudel Choco Cheese ,4.0,70000.0,210000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,3.0,81000.0,243000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,1.0,81000.0,81000,AGUSTUS
+,Banana Cake Cheese,1.0,80000.0,160000,AGUSTUS
+,Banana Cake Choco ,1.0,80000.0,80000,AGUSTUS
+,Banana Strudel Peanut Nutella ,2.0,95000.0,95000,AGUSTUS
+20/08/2026,Banana Strudel Choco Cheese ,3.0,70000.0,210000,AGUSTUS
+,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar ,1.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,3.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,2.0,81000.0,162000,AGUSTUS
+21/08/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,AGUSTUS
+,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,AGUSTUS
+,Extra Paperbag ,1.0,4000.0,4000,AGUSTUS
+,Banana Pudding Original,9.0,30000.0,270000,AGUSTUS
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,AGUSTUS
+22/08/2026,Banana Strudel Choco Cheese ,2.0,70000.0,140000,AGUSTUS
+,Banana Strudel Peanut Nutella ,1.0,81000.0,81000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,AGUSTUS
+24/08/2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,AGUSTUS
+,Banana Strudel Choco ,3.0,60000.0,180000,AGUSTUS
+,Banana Cake Ori ,2.0,60000.0,120000,AGUSTUS
+25/08/2026,Banana Strudel Cheese Nutella,2.0,90000.0,180000,AGUSTUS
+26/08/2026,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,AGUSTUS
+,Banana Strudel Choco ,3.0,60000.0,180000,AGUSTUS
+,Banana Palm Cinnamon,2.0,55000.0,110000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,3.0,81000.0,243000,AGUSTUS
+27/08/2026,Banana Strudel Choco Cheese - Banana Nugget Choco ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,1.0,81000.0,81000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,1.0,81000.0,81000,AGUSTUS
+28/08/2026,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,1.0,81000.0,81000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,3.0,81000.0,243000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,1.0,81000.0,81000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,4.0,81000.0,324000,AGUSTUS
+29/08/2026,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar ,2.0,81000.0,162000,AGUSTUS
+,Banana Cake Ori,1.0,60000.0,60000,AGUSTUS
+,Extra Paperbag ,1.0,4000.0,4000,AGUSTUS
+,Banana Strudel Choco Cheese,4.0,70000.0,280000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Vanilla ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,3.0,81000.0,81000,AGUSTUS
+31/08/2026,Banana Strudel Choco Cheese - Banana Nugget Choco ,2.0,81000.0,162000,AGUSTUS
+,Banana Strudel Choco Cheese - Banana Nugget Choco ,1.0,81000.0,81000,AGUSTUS
+,Banana Strudel Choco ,2.0,60000.0,60000,AGUSTUS
+02 September 2026,Banana Strudel Choco Cheese,7.0,70000.0,490000,SEPTEMBER
+,Banana Strudel Choco ,5.0,60000.0,300000,SEPTEMBER
+,Banana Strudel Cheese Nutella,4.0,90000.0,360000,SEPTEMBER
+,Banana Strudel Choco  ,3.0,60000.0,180000,SEPTEMBER
+,Banana Cake Cheese,1.0,80000.0,80000,SEPTEMBER
+03 September 2026,Banana Strudel Peanut Nutella ,1.0,90000.0,90000,SEPTEMBER
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,SEPTEMBER
+,Banana Nugget Vanilla Oreo ,1.0,27000.0,27000,SEPTEMBER
+,Banana Nugget Palm Sugar ,1.0,20000.0,20000,SEPTEMBER
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,SEPTEMBER
+04 September 2026,Banana Pudding Ori,2.0,35000.0,70000,SEPTEMBER
+,Banana Cake Cheese ,1.0,80000.0,80000,SEPTEMBER
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,SEPTEMBER
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,SEPTEMBER
+,Banana Strudel Choco,3.0,60000.0,180000,SEPTEMBER
+05 September 2026,Banana Cake Pcs,60.0,3500.0,210000,SEPTEMBER
+,Extra Paperbag,1.0,4000.0,4000,SEPTEMBER
+07 September 2026,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+,Banana Strudel Choco,3.0,60000.0,180000,SEPTEMBER
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,SEPTEMBER
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,SEPTEMBER
+,Banana Nugget Choco Almond,1.0,30000.0,30000,SEPTEMBER
+08 September 2026,Banana Nugget Palm Sugar ,2.0,20000.0,40000,SEPTEMBER
+,Banana Tiramisu Almond,1.0,30000.0,30000,SEPTEMBER
+,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+,Banana Strudel Choco ,1.0,60000.0,60000,SEPTEMBER
+,Banana Strudel Choco Cheese,4.0,70000.0,280000,SEPTEMBER
+,Banana Strudel Cheese Nutella,1.0,90000.0,90000,SEPTEMBER
+,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,SEPTEMBER
+09 September 2026,Banana Strudel Cheese Nutella,2.0,90000.0,180000,SEPTEMBER
+,Banana Cake Original ,3.0,60000.0,180000,SEPTEMBER
+,Banana Cake Choco ,1.0,80000.0,80000,SEPTEMBER
+10 September 2026,Banana Strudel Cheese Nutella,2.0,90000.0,180000,SEPTEMBER
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,SEPTEMBER
+,Extra Paperbag ,2.0,4000.0,8000,SEPTEMBER
+,Banana Nugget Palm Sugar ,2.0,20000.0,40000,SEPTEMBER
+,Banana Pudding Ori ,9.0,35000.0,315000,SEPTEMBER
+,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+11 September 2026,Banana Nugget Choco Cheese,2.0,27000.0,54000,SEPTEMBER
+,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+14 September 2026,Banana Strudel Cheese Nutella,1.0,90000.0,90000,SEPTEMBER
+,Banana Strudel Choco ,1.0,60000.0,60000,SEPTEMBER
+,Banana Strudel Cheese Nutella,2.0,90000.0,180000,SEPTEMBER
+,Banana Nugget Tiramisu Chocochip,2.0,27000.0,54000,SEPTEMBER
+,Banana Nugget Greentea ,1.0,20000.0,20000,SEPTEMBER
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,SEPTEMBER
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,SEPTEMBER
+15 September 2026,Banana Strudel Choco ,3.0,60000.0,180000,SEPTEMBER
+,Banana Nugget Choco Oreo ,2.0,27000.0,54000,SEPTEMBER
+,Banana Cake Ori ,2.0,60000.0,120000,SEPTEMBER
+16 September 2026,Banana Strudel Cheese Nutella,3.0,90000.0,270000,SEPTEMBER
+,Banana Strudel Choco ,1.0,60000.0,60000,SEPTEMBER
+,Banana Strudel Cheese Nutella,3.0,90000.0,270000,SEPTEMBER
+,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,SEPTEMBER
+17 September 2026,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+,Banana Strudel Choco,1.0,60000.0,60000,SEPTEMBER
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,SEPTEMBER
+,Extra Paperbag,1.0,4000.0,4000,SEPTEMBER
+,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,SEPTEMBER
+18 September 2026,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,SEPTEMBER
+,Banana Strudel Choco,2.0,60000.0,120000,SEPTEMBER
+,Banana Strudel Cheese Nutella ,1.0,90000.0,90000,SEPTEMBER
+,Banana Strudel Cheese Nutella ,1.0,90000.0,90000,SEPTEMBER
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,SEPTEMBER
+19 September 2026,Banana Nugget Tiramisu  ,2.0,20000.0,40000,SEPTEMBER
+,Banana Strudel Choco ,1.0,60000.0,60000,SEPTEMBER
+,Banana Strudel Choco ,1.0,60000.0,60000,SEPTEMBER
+21 September 2026,Banana Strudel Choco ,3.0,60000.0,180000,SEPTEMBER
+,Banana Strudel Cheese Nutella,2.0,90000.0,180000,SEPTEMBER
+,Banana Strudel Choco ,3.0,60000.0,180000,SEPTEMBER
+,Banana Strudel Cheese Nutella,1.0,90000.0,90000,SEPTEMBER
+22 September 2026,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+,Banana Strudel Cheese Nutella,3.0,90000.0,270000,SEPTEMBER
+,Banana Strudel Choco  ,1.0,60000.0,60000,SEPTEMBER
+25 September 2026,Banana Cake Choco ,1.0,80000.0,80000,SEPTEMBER
+,Banana Strudel Peanut Nutella ,1.0,90000.0,90000,SEPTEMBER
+,Banana Strudel Choco ,2.0,70000.0,140000,SEPTEMBER
+,Banana Nugget Vanilla ,1.0,20000.0,20000,SEPTEMBER
+26 September 2026,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,SEPTEMBER
+,Banana Strudel Choco ,2.0,60000.0,120000,SEPTEMBER
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,SEPTEMBER
+,Banana Strudel Choco ,1.0,60000.0,60000,SEPTEMBER
+28 September 2026,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,SEPTEMBER
+,Banana Strudel Peanut Nutella ,1.0,95000.0,95000,SEPTEMBER
+,Banana Strudel Choco ,1.0,60000.0,60000,SEPTEMBER
+,Banana Cake Pcs,40.0,3500.0,140000,SEPTEMBER
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,SEPTEMBER
+29 September 2026,Banana Strudel Choco Cheese,1.0,70000.0,70000,SEPTEMBER
+,Banana Strudel Choco Cheese,4.0,70000.0,280000,SEPTEMBER
+,Banana Strudel Choco,2.0,60000.0,120000,SEPTEMBER
+01 Oct 2026,Banana Strudel Choco Cheese ,3.0,70000.0,210000,OKTOBER
+,Banana strudel Choco Cheese ,2.0,70000.0,140000.0,OKTOBER
+,Banana strudel choco cheese,1.0,70000.0,70000.0,OKTOBER
+,Banana Cake Ori,1.0,60000.0,60000.0,OKTOBER
+,Banana Strudel Choco ,2.0,60000.0,120000,OKTOBER
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,OKTOBER
+02 Oct 2026,Banana Strudel Cheese Nutella  ,2.0,90000.0,180000,OKTOBER
+,Banana Strudel Choco Cheese ,1.0,70000.0,70000,OKTOBER
+,Banana Strudel Cheese Nutella ,4.0,90000.0,360000,OKTOBER
+03 Oct 2026,Banana Strudel Choco Cheese,2.0,70000.0,140000,OKTOBER
+,Banana Strudel Choco Cheese,1.0,70000.0,70000,OKTOBER
+,Banana Strudel Choco ,2.0,60000.0,120000,OKTOBER
+,Banana Strudel Choco,4.0,60000.0,240000,OKTOBER
+04 Oct 2026,Banana Strudel Choco Cheese,2.0,70000.0,140000,OKTOBER
+,Banana Cake Ori ,1.0,60000.0,60000,OKTOBER
+,Banana Cake Cheese,1.0,80000.0,80000,OKTOBER
+06 Oct 2026,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+,Banana Cake Cream Cheese,1.0,105000.0,105000,OKTOBER
+,Banana Cake Nutella ,1.0,100000.0,100000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,Banana Strudel Choco Cheese Half ,1.0,35000.0,35000,OKTOBER
+,Banana Strudel Choco ,1.0,60000.0,60000,OKTOBER
+07 Oct 2026,October Duo ,2.0,60000.0,120000,OKTOBER
+,Half Size Party,1.0,155000.0,155000,OKTOBER
+,Banana Strudel Choco ,2.0,60000.0,120000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+,Banana Strudel Cheese Nutella Half ,1.0,45000.0,45000,OKTOBER
+,Banana Strudel Peanut Nutella Half,2.0,50000.0,100000,OKTOBER
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,Banana Cake Nutella ,2.0,100000.0,200000,OKTOBER
+,Banana Cake Almond Chocochip,1.0,85000.0,85000,OKTOBER
+08 Oct 2026,October Duo ,3.0,60000.0,180000,OKTOBER
+,Banana Strudel Choco Cheese,4.0,70000.0,280000,OKTOBER
+,Banana Strudel Choco Cheese Half ,2.0,35000.0,70000,OKTOBER
+,Banana Cake Cream Cheese ,2.0,105000.0,210000,OKTOBER
+,Banana Cake Almond Chocochip,1.0,85000.0,85000,OKTOBER
+,Banana Strudel Choco Half ,3.0,30000.0,90000,OKTOBER
+,Half Size Party,1.0,155000.0,155000,OKTOBER
+,Banana Cake Nutella ,2.0,100000.0,200000,OKTOBER
+09 Oct 2026,Banana Cake Pcs,40.0,3500.0,140000,OKTOBER
+,Banana Cake Almond Chocochip,2.0,90000.0,180000,OKTOBER
+,Banana Strudel Peanut Nutella  ,2.0,95000.0,190000,OKTOBER
+,Banana Cake Almond Chocochip,1.0,90000.0,90000,OKTOBER
+,Banana Cake Cream Cheese,2.0,110000.0,220000,OKTOBER
+,Banana Cake Nutella ,1.0,105000.0,105000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+10/10/2026,Banana Strudel Cheese Nutella Half ,2.0,45000.0,90000,OKTOBER
+,Banana Strudel Choco Cheese  ,4.0,70000.0,280000,OKTOBER
+,Extra Paperbag,2.0,4000.0,8000,OKTOBER
+,Banana Pudding Ori ,3.0,35000.0,105000,OKTOBER
+,Banana Cake Almond Chocochip,1.0,90000.0,90000,OKTOBER
+12/10/2026,October Duo ,2.0,60000.0,120000,OKTOBER
+,October Duo ,3.0,60000.0,180000,OKTOBER
+,Banana Cake Cream Cheese,3.0,110000.0,330000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+13/10/2026,Banana Strudel Cheese Nutella Half ,1.0,35000.0,35000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Banana Cake Nutella ,3.0,105000.0,315000,OKTOBER
+,Banana Cake Pcs ,60.0,3500.0,210000,OKTOBER
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,OKTOBER
+14/10/2026,Banana Strudel Choco ,2.0,60000.0,120000,OKTOBER
+,Half Size Party,1.0,155000.0,155000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+,Extra Paperbag,1.0,4000.0,4000,OKTOBER
+15/10/2026,Half Size Party,2.0,155000.0,310000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Banana Strudel Cheese Nutella Half ,2.0,45000.0,90000,OKTOBER
+,Banana Strudel Peanut Nutella ,2.0,95000.0,190000,OKTOBER
+,Banana Strudel Choco Half ,4.0,30000.0,120000,OKTOBER
+17/10/2026,Banana Strudel Choco Cheese ,5.0,70000.0,350000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,OKTOBER
+,Banana Strudel Choco,2.0,60000.0,120000,OKTOBER
+19/10/2026,Banana Cake Cream Cheese ,1.0,110000.0,110000,OKTOBER
+,Banana Cake Nutella ,1.0,105000.0,105000,OKTOBER
+,Banana Strudel Choco Cheese ,3.0,70000.0,210000,OKTOBER
+,Banana Strudel Choco ,2.0,60000.0,120000,OKTOBER
+,Banana Strudel Cheese Nutella Half ,1.0,45000.0,45000,OKTOBER
+,Banana Strudel Peanut Nutella Half ,1.0,50000.0,50000,OKTOBER
+20/10/2026,Banana Strudel Choco ,1.0,60000.0,60000,OKTOBER
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,OKTOBER
+,Banana Strudel Choco ,1.0,60000.0,60000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Extra Paperbag,1.0,4000.0,4000,OKTOBER
+21/10/2026,Banana Strudel Choco ,2.0,60000.0,120000,OKTOBER
+,Banana Nugget Choco Cheese,1.0,27000.0,27000,OKTOBER
+,Banana Strudel Choco Cheese,2.0,70000.0,140000,OKTOBER
+,Banana Strudel Choco ,1.0,60000.0,60000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Banana Cake Cream Cheese ,1.0,110000.0,110000,OKTOBER
+,Banana Cake Ori ,1.0,60000.0,60000,OKTOBER
+22/10/2026,Banana Strudel Cheese Nutella ,1.0,95000.0,95000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+,Half & bite ,3.0,50000.0,150000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,Banana Strudel Choco Cheese ,3.0,70000.0,210000,OKTOBER
+,Banana Strudel Choco ,1.0,60000.0,60000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+23/10/2026,Banana Strudel Cheese Nutella ,1.0,90000.0,90000,OKTOBER
+,Banana Strudel Peanut Nutella Half ,4.0,50000.0,200000,OKTOBER
+,Banana Cake Nutella ,2.0,105000.0,210000,OKTOBER
+,Banana Cake Almond Chocochip,1.0,90000.0,90000,OKTOBER
+,Banana Nugget Greentea,1.0,20000.0,20000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+24/10/2026,Half & Bite ,2.0,50000.0,100000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,Banana Strudel Choco Cheese Half Size,4.0,35000.0,140000,OKTOBER
+,Banana Strudel Cheese Nutella Half Size,1.0,45000.0,45000,OKTOBER
+,Banana Cake Original ,1.0,60000.0,60000,OKTOBER
+,Banana Cake Pcs ,100.0,3500.0,350000,OKTOBER
+25/10/2026,Half Size Party,1.0,155000.0,155000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,October Duo ,4.0,60000.0,240000,OKTOBER
+,Banana Strudel Cheese Nutella Half ,1.0,45000.0,45000,OKTOBER
+,Banana Strudel Peanut Nutella Half ,1.0,50000.0,50000,OKTOBER
+26/10/2026,Banana Strudel Choco ,3.0,60000.0,180000,OKTOBER
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Banana Strudel Choco Cheese ,3.0,70000.0,210000,OKTOBER
+,Banana Strudel Choco ,1.0,60000.0,60000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,OKTOBER
+27/10/2026,October Duo ,1.0,60000.0,60000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,October Duo ,3.0,60000.0,180000,OKTOBER
+,Banana Cake Nutella ,2.0,105000.0,210000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+,Banana Nugget Tiramisu Almond,1.0,30000.0,30000,OKTOBER
+,Banana Nugget Choco Cheese,2.0,27000.0,54000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+28/10/2026,Banana Cake Almond Chocochip,2.0,90000.0,180000,OKTOBER
+,Half & Bite ,4.0,50000.0,200000,OKTOBER
+,Banana Strudel Cheese Nutella Half ,1.0,45000.0,45000,OKTOBER
+,Banana Strudel Choco Cheese  ,2.0,70000.0,140000,OKTOBER
+,Banana Cake Nutella ,2.0,105000.0,210000,OKTOBER
+29/10/2026,Banana Strudel Cheese Nutella ,2.0,90000.0,180000,OKTOBER
+,Banana Strudel Choco Cheese ,2.0,70000.0,140000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+30/10/2026,October Duo ,1.0,60000.0,60000,OKTOBER
+,Banana Cake Almond Chocochip,1.0,90000.0,90000,OKTOBER
+,Banana Cake Cream Cheese ,1.0,110000.0,110000,OKTOBER
+,Banana Nugget Choco Almond,2.0,30000.0,60000,OKTOBER
+,Banana Nugget Vanilla Red Velvet,1.0,25000.0,25000,OKTOBER
+,Banana Strudel Choco Cheese,3.0,70000.0,210000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
+31/10/2026,October Duo ,2.0,60000.0,120000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,Half & Bite ,1.0,50000.0,50000,OKTOBER
+,October Duo ,2.0,60000.0,120000,OKTOBER
+,October Duo ,1.0,60000.0,60000,OKTOBER
+,Half & Bite ,2.0,50000.0,100000,OKTOBER
