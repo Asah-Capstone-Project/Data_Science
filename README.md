@@ -174,5 +174,3 @@ Project A26-CS048 – Optimalisasi Produksi UMKM Bananettes.
 **Data Science (DS):** Data gathering, data assessment, data cleaning, exploratory data analysis, visualization, and clean dataset preparation.
 
 ---
-
-*This notebook is part of the Bananettes project, which aims to support better production planning through sales data analysis and demand forecasting.*
