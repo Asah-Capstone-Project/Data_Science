@@ -19,18 +19,46 @@ Analisis dalam notebook ini menjawab beberapa pertanyaan bisnis:
 3. Produk apa yang paling banyak mengalami sisa produksi (*waste*)?
 4. Seberapa besar variasi permintaan harian pada produk-produk utama?
 
+## Repository Structure
+
+```text
+Data_Science/
+├── Clean_doc/
+│   ├── bananettes_data_dictionary.csv
+│   ├── bananettes_sales_daily_clean.csv
+│   ├── bananettes_sales_feature_engineered.csv
+│   ├── bananettes_test.csv
+│   ├── bananettes_train.csv
+│   └── bananettes_waste_bulanan_clean.csv
+├── Code/
+│   ├── feature_engineering.ipynb
+│   └── notebook_bananettes.ipynb
+├── Doc/
+│   ├── bananettes_sales_juni_okt_2026.csv
+│   └── bananettes_waste_juni_okt_2026.csv
+├── dashboard/
+│   └── dashboard.py
+├── template/
+│   ├── template_penjualan_bananettes.csv
+│   └── template_penjualan_bananettes.xlsx
+├── README.md
+└── requirements.txt
+```
+
 ## Dataset
 
-Notebook menggunakan dua dataset input:
+Dataset input mentah berada di folder `Doc/`:
 
 | File | Deskripsi | Kolom utama |
 |---|---|---|
-| `bananettes_sales_juni_okt_2026.csv` | Catatan transaksi penjualan Juni–Oktober 2026 | `Tanggal`, `Orderan`, `Qty`, `Harga`, `Total`, `Sumber_Sheet` |
-| `bananettes_waste_juni_okt_2026.csv` | Rekap sisa produksi per bulan | `Bulan`, `Produk`, `Total_Waste` |
+| `Doc/bananettes_sales_juni_okt_2026.csv` | Catatan transaksi penjualan Juni–Oktober 2026 | `Tanggal`, `Orderan`, `Qty`, `Harga`, `Total`, `Sumber_Sheet` |
+| `Doc/bananettes_waste_juni_okt_2026.csv` | Rekap sisa produksi per bulan | `Bulan`, `Produk`, `Total_Waste` |
 
 Data penjualan awal terdiri dari 744 baris dan 6 kolom. Data *waste* terdiri dari 9 baris dan 3 kolom. Data *waste* tersedia dalam bentuk rekap bulanan, bukan catatan harian.
 
-> **Catatan:** Kedua file CSV input harus tersedia di working directory notebook sebelum notebook dijalankan.
+Folder `template/` juga menyediakan format standar pencatatan penjualan (`template_penjualan_bananettes.csv` dan `template_penjualan_bananettes.xlsx`) sebagai acuan pencatatan data ke depannya.
+
+> **Catatan:** Pada kode notebook saat ini (`Code/notebook_bananettes.ipynb` dan `Code/feature_engineering.ipynb`), path pembacaan file masih diarahkan ke working directory notebook (sesuai penggunaan di Google Colab). Jika dijalankan secara lokal, sesuaikan path ke folder `../Doc/` atau `../Clean_doc/`, atau salin file input ke working directory notebook.
 
 ## Workflow
 
@@ -86,16 +114,38 @@ Visualisasi menggunakan Matplotlib dan Seaborn untuk membantu memahami hasil ana
 - Total *waste* dan *waste rate* per produk.
 - Distribusi permintaan harian produk utama menggunakan boxplot.
 
-### 6. Dataset Export
+### 6. Feature Engineering & Data Splitting
 
-Notebook menghasilkan dua dataset bersih dalam format CSV:
+Dilakukan pada `Code/feature_engineering.ipynb` menggunakan data penjualan harian yang telah dibersihkan (`bananettes_sales_daily_clean.csv`), meliputi:
+
+- Pembuatan fitur waktu: `day_of_week`, `day_of_month`, `month`, dan `is_weekend`.
+- Penambahan fitur kalender dan konteks lokal Bali: `is_national_holiday`, `is_bali_event`, `is_event`, `is_pre_galungan`, `is_pre_kuningan`, dan `is_bali_minor_event` beserta metadata nama event.
+- Pembagian data latih dan uji menggunakan *time-based split* tanpa tanggal yang tumpang tindih.
+- Penyusunan *data dictionary* yang mendokumentasikan tipe data, deskripsi, dan peran setiap kolom (`target`, `model feature`, `time identifier`, dan `metadata`).
+
+### 7. Dataset Export
+
+Seluruh hasil pembersihan dan *feature engineering* disimpan di folder `Clean_doc/`:
 
 | File output | Deskripsi |
 |---|---|
-| `bananettes_sales_daily_clean.csv` | Data penjualan yang telah dibersihkan dan diagregasikan per tanggal, produk, serta kategori pesanan |
-| `bananettes_waste_bulanan_clean.csv` | Data *waste* bulanan yang telah dibersihkan dan distandardisasi |
+| `Clean_doc/bananettes_sales_daily_clean.csv` | Data penjualan yang telah dibersihkan dan diagregasikan per tanggal, produk, serta kategori pesanan |
+| `Clean_doc/bananettes_waste_bulanan_clean.csv` | Data *waste* bulanan yang telah dibersihkan dan distandardisasi |
+| `Clean_doc/bananettes_sales_feature_engineered.csv` | Dataset penjualan harian yang telah dilengkapi fitur waktu, hari libur, dan event Bali |
+| `Clean_doc/bananettes_train.csv` | Data latih hasil *time-based split* untuk pengembangan model forecasting |
+| `Clean_doc/bananettes_test.csv` | Data uji hasil *time-based split* untuk evaluasi model forecasting |
+| `Clean_doc/bananettes_data_dictionary.csv` | Dokumentasi kolom, tipe data, deskripsi, dan peran fitur pada dataset |
 
-Dataset hasil pembersihan dapat digunakan untuk analisis lanjutan dan menjadi salah satu sumber data bagi tim AI Engineer dalam pengembangan model forecasting.
+Dataset hasil pembersihan dan *feature engineering* ini digunakan sebagai salah satu sumber data bagi tim AI Engineer dalam pengembangan model forecasting.
+
+### 8. Interactive Dashboard
+
+Dashboard EDA dibangun menggunakan Streamlit pada `dashboard/dashboard.py` dengan membaca dataset bersih dari folder `Clean_doc/`. Fitur utama yang tersedia meliputi:
+
+- Filter interaktif berdasarkan rentang tanggal transaksi dan kategori pesanan (`Reguler`, `Promo/Hampers`, atau `Semua`).
+- Ringkasan metrik KPI (total terjual, total pendapatan, jumlah hari aktif, dan total *waste*).
+- Visualisasi keempat pertanyaan bisnis: produk terlaris dan terendah, tren bulanan serta perbandingan *weekday* vs. *weekend*, analisis *waste* dan *waste rate*, serta boxplot variasi permintaan harian 4 varian utama Banana Strudel.
+- Ringkasan verifikasi cakupan 3 produk utama reguler yang dipetakan dengan model AI Engineer dan web app SPK.
 
 ## Key Findings
 
@@ -115,49 +165,44 @@ Berdasarkan hasil analisis pada periode Juni–Oktober 2026:
 - **NumPy** – operasi numerik dan pengolahan data.
 - **Matplotlib** – visualisasi data.
 - **Seaborn** – visualisasi statistik.
+- **openpyxl** – dukungan pembacaan/penulisan file Excel (`.xlsx`).
+- **Streamlit** – pengembangan dashboard EDA interaktif.
 
 ## How to Run
 
 ### 1. Clone repository
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/Asah-Capstone-Project/Data_Science.git
+cd Data_Science
 ```
 
 ### 2. Install dependencies
 
-Pastikan Python sudah terpasang, kemudian jalankan:
+Pastikan Python sudah terpasang, kemudian install seluruh dependency dari `requirements.txt`:
 
 ```bash
-pip install pandas numpy matplotlib seaborn
+pip install -r requirements.txt
 ```
 
-### 3. Prepare datasets
+### 3. Menjalankan Notebook (Data Wrangling, EDA & Feature Engineering)
 
-Letakkan kedua file CSV input pada working directory yang sama dengan notebook:
+Buka notebook di folder `Code/` menggunakan Jupyter Notebook, JupyterLab, VS Code, atau Google Colab secara berurutan:
 
-```text
-project/
-├── notebook_bananettes.ipynb
-├── bananettes_sales_juni_okt_2026.csv
-└── bananettes_waste_juni_okt_2026.csv
+1. `Code/notebook_bananettes.ipynb` – proses *data wrangling*, EDA, dan pembuatan data bersih (`bananettes_sales_daily_clean.csv` dan `bananettes_waste_bulanan_clean.csv`).
+2. `Code/feature_engineering.ipynb` – proses *feature engineering*, *time-based split*, dan pembuatan *data dictionary*.
+
+> **Catatan:** Pastikan path input/output pada notebook disesuaikan dengan lokasi folder `Doc/` dan `Clean_doc/` apabila dijalankan di lingkungan lokal.
+
+### 4. Menjalankan Dashboard Streamlit
+
+Dari root folder repository, jalankan:
+
+```bash
+streamlit run dashboard/dashboard.py
 ```
 
-### 4. Run the notebook
-
-Buka `notebook_bananettes.ipynb` menggunakan Jupyter Notebook, JupyterLab, atau Google Colab. Jalankan setiap cell secara berurutan.
-
-### 5. Get the output
-
-Setelah seluruh cell berhasil dijalankan, notebook akan menghasilkan:
-
-```text
-bananettes_sales_daily_clean.csv
-bananettes_waste_bulanan_clean.csv
-```
-
-File output tersimpan di working directory tempat notebook dijalankan.
+Dashboard akan otomatis membaca dataset bersih dari folder `Clean_doc/` dan dapat diakses melalui browser pada alamat lokal yang ditampilkan Streamlit.
 
 ## Project Scope & Limitations
 
@@ -165,12 +210,12 @@ File output tersimpan di working directory tempat notebook dijalankan.
 - Data *waste* hanya tersedia dalam rekap bulanan, sehingga analisisnya belum dapat dilakukan pada tingkat harian.
 - Data produksi harian belum tersedia dalam dataset yang digunakan pada notebook ini.
 - Pesanan promo, hampers, dan pesanan borongan memiliki karakteristik yang berbeda dari penjualan reguler dan perlu diperhatikan dalam analisis lanjutan.
-- Notebook ini berfokus pada data preparation dan EDA. Pengembangan, evaluasi, serta pemilihan model forecasting dilakukan pada tahap terpisah oleh tim AI Engineer.
+- Repository ini berfokus pada *data preparation*, EDA, *feature engineering*, dan dashboard visualisasi. Pengembangan, evaluasi, serta pemilihan model forecasting dilakukan pada tahap terpisah oleh tim AI Engineer.
 
 ## Team
 
 Project A26-CS048 – Optimalisasi Produksi UMKM Bananettes.
 
-**Data Science (DS):** Data gathering, data assessment, data cleaning, exploratory data analysis, visualization, and clean dataset preparation.
+**Data Science (DS):** Data gathering, data assessment, data cleaning, exploratory data analysis, visualization, feature engineering, dataset preparation, and EDA dashboard.
 
 ---
