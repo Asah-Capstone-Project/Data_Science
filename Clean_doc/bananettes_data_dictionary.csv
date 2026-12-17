@@ -1,0 +1,18 @@
+column,data_type,description,role
+tanggal_transaksi,datetime,Tanggal terjadinya transaksi penjualan.,Time identifier
+nama_produk,object,Nama produk yang terjual.,Model feature
+kategori_order,object,"Kategori transaksi, seperti Reguler atau Promo/Hampers.","Metadata, tidak digunakan sebagai fitur awal"
+jumlah_terjual,int,Jumlah produk yang terjual dalam transaksi.,Target
+total_harga,numeric,Total nilai harga transaksi.,"Metadata, tidak digunakan sebagai fitur awal"
+day_of_week,int,"Hari dalam seminggu, Senin=0 sampai Minggu=6.",Model feature
+day_of_month,int,"Tanggal dalam bulan, dari 1 sampai 31.",Model feature
+month,int,Nomor bulan transaksi.,Model feature
+is_weekend,int,"Penanda akhir pekan. 1=Sabtu/Minggu, 0=hari lainnya.",Model feature
+is_national_holiday,int,"Penanda hari libur nasional. 1=libur, 0=bukan libur.",Model feature
+is_bali_event,int,Penanda hari besar atau event Bali yang telah ditentukan.,Model feature
+event_name,object,Nama hari libur nasional atau event Bali pada tanggal transaksi.,Metadata
+is_event,int,Penanda gabungan adanya hari libur nasional atau event Bali.,Model feature
+is_pre_galungan,int,Penanda periode menjelang Galungan sesuai rentang yang ditentukan.,Model feature
+is_pre_kuningan,int,Penanda periode menjelang Kuningan sesuai rentang yang ditentukan.,Model feature
+is_bali_minor_event,int,Penanda rerainan atau event Bali lainnya yang telah didaftarkan.,Model feature
+bali_minor_event_name,object,Nama rerainan atau event Bali lainnya pada tanggal transaksi.,Metadata

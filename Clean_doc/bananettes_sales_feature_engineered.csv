@@ -1,0 +1,488 @@
+tanggal_transaksi,nama_produk,kategori_order,jumlah_terjual,total_harga,day_of_week,day_of_month,month,is_weekend,is_national_holiday,is_bali_event,event_name,is_event,is_pre_galungan,is_pre_kuningan,is_bali_minor_event,bali_minor_event_name
+2026-06-01,Banana Nugget,Reguler,3,107500,0,1,6,0,1,0,Hari Lahir Pancasila,1,0,0,0,Tidak ada rerainan
+2026-06-01,Banana Strudel Choco Cheese,Reguler,8,560000,0,1,6,0,1,0,Hari Lahir Pancasila,1,0,0,0,Tidak ada rerainan
+2026-06-02,Banana Cake Choco,Reguler,1,80000,1,2,6,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-06-02,Banana Cake Original,Reguler,1,60000,1,2,6,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-06-02,Banana Nugget,Reguler,3,117866,1,2,6,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-06-02,Banana Strudel Choco,Reguler,2,120000,1,2,6,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-06-02,Banana Strudel Choco Cheese,Reguler,9,630000,1,2,6,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-06-03,Banana Strudel Choco,Reguler,2,120000,2,3,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-03,Banana Strudel Choco Cheese,Reguler,1,70000,2,3,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-03,Rahayu Hampers,Promo/Hampers,1,170000,2,3,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-04,Sekar Hampers,Promo/Hampers,2,350000,3,4,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-04,Banana Strudel Choco,Reguler,4,280000,3,4,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-04,Banana Strudel Choco Cheese,Reguler,5,350000,3,4,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-04,Ayu Hampers,Promo/Hampers,1,145000,3,4,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-04,Banana Cake Original,Reguler,10,720000,3,4,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-05,Banana Strudel Choco Cheese,Reguler,6,420000,4,5,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-06,Ayu Hampers,Promo/Hampers,1,145000,5,6,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-06,Banana Cake Cheese,Reguler,3,240000,5,6,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-06,Banana Cake Choco,Reguler,3,180000,5,6,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-06,Banana Nugget Choco Cheese,Reguler,1,25000,5,6,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-06,Banana Strudel Choco Cheese,Reguler,4,280000,5,6,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-08,Ayu Hampers,Promo/Hampers,6,900000,0,8,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-08,Banana Strudel Choco,Reguler,4,240000,0,8,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-08,Banana Strudel Choco Cheese,Reguler,18,1330000,0,8,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-08,Rahayu Hampers,Promo/Hampers,2,350000,0,8,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-09,Banana Strudel Choco,Reguler,2,120000,1,9,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-09,Banana Nugget Choco Almond,Reguler,1,30000,1,9,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-09,Banana Strudel Choco Cheese,Reguler,6,430000,1,9,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-09,Banana Nugget,Reguler,1,21089,1,9,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-09,Ayu Hampers,Promo/Hampers,2,300000,1,9,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-09,Banana Nugget Choco,Reguler,3,140000,1,9,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-10,Ayu Hampers,Promo/Hampers,5,750000,2,10,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-10,Banana Nugget Choco Cheese,Reguler,2,140000,2,10,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-10,Banana Strudel Choco,Reguler,43,2610000,2,10,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-10,Banana Strudel Choco Cheese,Reguler,13,940000,2,10,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-10,Rahayu Hampers,Promo/Hampers,2,350000,2,10,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-11,Ayu Hampers,Promo/Hampers,6,900000,3,11,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-11,Banana Strudel Choco,Reguler,5,300000,3,11,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-11,Banana Strudel Choco Cheese,Reguler,18,1260000,3,11,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-11,Rahayu Hampers,Promo/Hampers,1,175000,3,11,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-12,Sekar Hampers,Promo/Hampers,2,360000,4,12,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-12,Banana Strudel Choco Cheese,Reguler,12,880000,4,12,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-12,Rahayu Hampers,Promo/Hampers,4,700000,4,12,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-12,Banana Nugget,Reguler,1,21089,4,12,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-12,Ayu Hampers,Promo/Hampers,8,1200000,4,12,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-12,Banana Strudel Choco,Reguler,6,360000,4,12,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-13,Banana Nugget,Reguler,1,21089,5,13,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-13,Banana Strudel Choco,Reguler,6,390000,5,13,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-13,Banana Strudel Choco Cheese,Reguler,8,560000,5,13,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-14,Banana Strudel Choco Cheese,Reguler,18,1300000,6,14,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-14,Banana Nugget,Reguler,2,94000,6,14,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-14,Banana Strudel Choco,Reguler,2,120000,6,14,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-14,Ayu Hampers,Promo/Hampers,5,750000,6,14,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-14,Banana Cake Original,Reguler,1,60000,6,14,6,1,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-15,Ayu Hampers,Promo/Hampers,1,150000,0,15,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-15,Banana Nugget,Reguler,1,21089,0,15,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-15,Banana Strudel Choco,Reguler,2,120000,0,15,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-15,Banana Strudel Choco Cheese,Reguler,14,1010000,0,15,6,0,0,0,Tidak ada event,0,1,0,0,Tidak ada rerainan
+2026-06-16,Banana Strudel Choco,Reguler,2,120000,1,16,6,0,1,1,Tahun Baru Islam 1448 H | Penampahan Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-16,Sekar Hampers,Promo/Hampers,1,180000,1,16,6,0,1,1,Tahun Baru Islam 1448 H | Penampahan Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-16,Banana Strudel Choco Cheese,Reguler,21,1470000,1,16,6,0,1,1,Tahun Baru Islam 1448 H | Penampahan Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-16,Banana Nugget Tiramisu Chocochip,Reguler,1,27000,1,16,6,0,1,1,Tahun Baru Islam 1448 H | Penampahan Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-16,Banana Cake Original,Reguler,1,60000,1,16,6,0,1,1,Tahun Baru Islam 1448 H | Penampahan Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-16,Banana Nugget Tiramisu Almond,Reguler,1,30000,1,16,6,0,1,1,Tahun Baru Islam 1448 H | Penampahan Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-16,Banana Nugget Tiramisu Choco Oreo,Reguler,1,30000,1,16,6,0,1,1,Tahun Baru Islam 1448 H | Penampahan Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-16,Banana Cake Cheese,Reguler,1,80000,1,16,6,0,1,1,Tahun Baru Islam 1448 H | Penampahan Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-17,Banana Strudel Choco,Reguler,1,60000,2,17,6,0,0,1,Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-17,Banana Strudel Choco Cheese,Reguler,9,630000,2,17,6,0,0,1,Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-18,Ayu Hampers,Promo/Hampers,4,600000,3,18,6,0,0,1,Umanis Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-18,Banana Nugget,Reguler,2,60000,3,18,6,0,0,1,Umanis Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-18,Banana Strudel Choco Cheese,Reguler,7,490000,3,18,6,0,0,1,Umanis Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-18,Rahayu Hampers,Promo/Hampers,1,175000,3,18,6,0,0,1,Umanis Galungan,1,0,0,0,Tidak ada rerainan
+2026-06-19,Banana Cake Cheese,Reguler,1,80000,4,19,6,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-06-19,Banana Strudel Choco,Reguler,5,350000,4,19,6,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-06-19,Banana Strudel Choco Cheese,Reguler,5,380000,4,19,6,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-06-20,Banana Strudel Choco Cheese,Reguler,7,490000,5,20,6,1,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-20,Banana Nugget,Reguler,2,60000,5,20,6,1,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-22,Banana Cake Original,Reguler,1,60000,0,22,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-22,Banana Nugget Tiramisu,Reguler,1,20000,0,22,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-22,Banana Nugget Vanilla,Reguler,1,20000,0,22,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-22,Banana Strudel Choco Cheese,Reguler,4,280000,0,22,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-23,Banana Nugget Tiramisu,Reguler,1,20000,1,23,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-23,Banana Strudel Choco,Reguler,3,180000,1,23,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-23,Banana Strudel Choco Cheese,Reguler,1,70000,1,23,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-24,Banana Nugget,Reguler,2,60000,2,24,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-24,Banana Strudel Choco Cheese,Reguler,5,350000,2,24,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-25,Banana Strudel Choco Cheese,Reguler,5,350000,3,25,6,0,0,0,Tidak ada event,0,0,1,0,Tidak ada rerainan
+2026-06-26,Banana Strudel Choco,Reguler,1,60000,4,26,6,0,0,1,Penampahan Kuningan,1,0,0,0,Tidak ada rerainan
+2026-06-26,Banana Nugget Tiramisu Cheese,Reguler,1,27000,4,26,6,0,0,1,Penampahan Kuningan,1,0,0,0,Tidak ada rerainan
+2026-06-26,Banana Nugget Tiramisu Choco Cheese,Reguler,1,27000,4,26,6,0,0,1,Penampahan Kuningan,1,0,0,0,Tidak ada rerainan
+2026-06-26,Banana Strudel Choco Cheese,Reguler,2,140000,4,26,6,0,0,1,Penampahan Kuningan,1,0,0,0,Tidak ada rerainan
+2026-06-27,Banana Strudel Choco Cheese,Reguler,6,420000,5,27,6,1,0,1,Kuningan,1,0,0,0,Tidak ada rerainan
+2026-07-01,Banana Cake Choco,Reguler,1,80000,2,1,7,0,0,0,Buda Wage Langkir,1,0,0,1,Buda Wage Langkir
+2026-07-01,Banana Nugget Vanilla,Reguler,2,40000,2,1,7,0,0,0,Buda Wage Langkir,1,0,0,1,Buda Wage Langkir
+2026-07-01,Banana Strudel Choco,Reguler,7,420000,2,1,7,0,0,0,Buda Wage Langkir,1,0,0,1,Buda Wage Langkir
+2026-07-01,Banana Strudel Choco Cheese,Reguler,3,210000,2,1,7,0,0,0,Buda Wage Langkir,1,0,0,1,Buda Wage Langkir
+2026-07-02,Banana Nugget Tiramisu Chocochip,Reguler,1,27000,3,2,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-02,Banana Nugget Vanilla,Reguler,2,40000,3,2,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-02,Banana Strudel Choco Cheese,Reguler,6,420000,3,2,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-03,Banana Cake Original,Reguler,1,60000,4,3,7,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-07-03,Banana Cake Pcs,Reguler,100,350000,4,3,7,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-07-03,Banana Strudel Cheese Nutella,Reguler,3,240000,4,3,7,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-07-03,Banana Strudel Choco,Reguler,7,420000,4,3,7,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-07-03,Banana Strudel Choco Cheese,Reguler,4,280000,4,3,7,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-07-04,Banana Strudel Peanut Nutella,Reguler,1,85000,5,4,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-04,Banana Strudel Choco,Reguler,9,540000,5,4,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-04,Banana Strudel Cheese Nutella,Reguler,2,160000,5,4,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-04,Banana Cake Original,Reguler,2,120000,5,4,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-05,Banana Cake Cheese,Reguler,2,160000,6,5,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-05,Banana Cake Original,Reguler,2,120000,6,5,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-05,Banana Strudel Cheese Nutella,Reguler,2,160000,6,5,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-05,Banana Strudel Choco,Reguler,3,180000,6,5,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-05,Banana Strudel Choco Cheese,Reguler,4,280000,6,5,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-06,Banana Nugget Choco Cheese,Reguler,1,27000,0,6,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-06,Banana Strudel Cheese Nutella,Reguler,1,80000,0,6,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-06,Banana Strudel Choco,Reguler,4,240000,0,6,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-06,Banana Strudel Peanut Nutella,Reguler,1,85000,0,6,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-07,Sekar Hampers,Promo/Hampers,2,360000,1,7,7,0,0,0,Anggara Kasih Medangsia,1,0,0,1,Anggara Kasih Medangsia
+2026-07-07,Rahayu Hampers,Promo/Hampers,3,525000,1,7,7,0,0,0,Anggara Kasih Medangsia,1,0,0,1,Anggara Kasih Medangsia
+2026-07-07,Banana Strudel Choco Cheese,Reguler,10,740000,1,7,7,0,0,0,Anggara Kasih Medangsia,1,0,0,1,Anggara Kasih Medangsia
+2026-07-07,Banana Strudel Choco,Reguler,6,360000,1,7,7,0,0,0,Anggara Kasih Medangsia,1,0,0,1,Anggara Kasih Medangsia
+2026-07-07,Banana Strudel Cheese Nutella,Reguler,1,80000,1,7,7,0,0,0,Anggara Kasih Medangsia,1,0,0,1,Anggara Kasih Medangsia
+2026-07-07,Banana Nugget Vanilla,Reguler,1,20000,1,7,7,0,0,0,Anggara Kasih Medangsia,1,0,0,1,Anggara Kasih Medangsia
+2026-07-07,Banana Nugget Tiramisu Chocochip,Reguler,2,54000,1,7,7,0,0,0,Anggara Kasih Medangsia,1,0,0,1,Anggara Kasih Medangsia
+2026-07-07,Ayu Hampers,Promo/Hampers,2,300000,1,7,7,0,0,0,Anggara Kasih Medangsia,1,0,0,1,Anggara Kasih Medangsia
+2026-07-08,Banana Strudel Choco,Reguler,1,60000,2,8,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-08,Banana Strudel Choco Cheese,Reguler,2,140000,2,8,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-08,Banana Strudel Peanut Nutella,Reguler,1,85000,2,8,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-09,Banana Strudel Cheese Nutella,Reguler,3,240000,3,9,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-09,Banana Strudel Choco,Reguler,6,360000,3,9,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-09,Banana Strudel Choco Cheese,Reguler,2,140000,3,9,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-10,Banana Nugget Palm Sugar,Reguler,3,60000,4,10,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-10,Banana Strudel Choco,Reguler,5,300000,4,10,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-10,Banana Strudel Peanut Nutella,Reguler,2,170000,4,10,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-11,Banana Strudel Cheese Nutella,Reguler,1,90000,5,11,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-11,Banana Strudel Choco,Reguler,2,120000,5,11,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-11,Banana Nugget Choco,Reguler,1,20000,5,11,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-12,Banana Nugget Choco Cheese,Reguler,1,27000,6,12,7,1,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-07-12,Banana Strudel Cheese Nutella,Reguler,1,90000,6,12,7,1,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-07-12,Banana Strudel Choco,Reguler,2,120000,6,12,7,1,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-07-12,Banana Strudel Peanut Nutella,Reguler,1,95000,6,12,7,1,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-07-13,Banana Strudel Cheese Nutella,Reguler,2,180000,0,13,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-13,Banana Strudel Choco Cheese,Reguler,3,210000,0,13,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-14,Banana Nugget Greentea,Reguler,1,20000,1,14,7,0,0,0,Tilem,1,0,0,1,Tilem
+2026-07-14,Banana Nugget Vanilla Palm Sugar,Reguler,1,25000,1,14,7,0,0,0,Tilem,1,0,0,1,Tilem
+2026-07-14,Banana Strudel Choco Cheese,Reguler,2,140000,1,14,7,0,0,0,Tilem,1,0,0,1,Tilem
+2026-07-15,Banana Nugget Original,Reguler,1,15000,2,15,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-15,Banana Strudel Choco,Reguler,2,120000,2,15,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-15,Banana Strudel Choco Cheese,Reguler,2,140000,2,15,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-15,Banana Strudel Peanut Nutella,Reguler,1,95000,2,15,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-16,Banana Strudel Choco Cheese,Reguler,2,140000,3,16,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-16,Banana Strudel Choco,Reguler,2,120000,3,16,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-16,Banana Cake Choco,Reguler,2,160000,3,16,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-16,Banana Cake Cheese,Reguler,3,240000,3,16,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-17,Banana Strudel Choco Cheese,Reguler,4,280000,4,17,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-18,Banana Nugget Vanilla,Reguler,1,20000,5,18,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-18,Banana Strudel Choco Cheese,Reguler,3,210000,5,18,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-19,Banana Cake Original,Reguler,2,120000,6,19,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-19,Banana Strudel Choco,Reguler,1,60000,6,19,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-19,Banana Strudel Choco Cheese,Reguler,1,70000,6,19,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-19,Banana Strudel Peanut Nutella,Reguler,1,95000,6,19,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-20,Banana Strudel Cheese Nutella,Reguler,2,180000,0,20,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-20,Banana Strudel Choco Cheese,Reguler,5,350000,0,20,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-21,Banana Strudel Cheese Nutella,Reguler,1,90000,1,21,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-21,Banana Strudel Choco,Reguler,1,60000,1,21,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-21,Banana Strudel Choco Cheese,Reguler,2,140000,1,21,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-22,Banana Strudel Peanut Nutella,Reguler,1,95000,2,22,7,0,0,0,Buda Keliwon Pegatuwakan,1,0,0,1,Buda Keliwon Pegatuwakan
+2026-07-22,Banana Strudel Choco,Reguler,1,60000,2,22,7,0,0,0,Buda Keliwon Pegatuwakan,1,0,0,1,Buda Keliwon Pegatuwakan
+2026-07-23,Banana Nugget Choco,Reguler,1,20000,3,23,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-23,Banana Nugget Original,Reguler,2,30000,3,23,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-23,Banana Strudel Choco,Reguler,3,180000,3,23,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-24,Banana Cake Original,Reguler,3,180000,4,24,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-24,Banana Strudel Cheese Nutella,Reguler,1,90000,4,24,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-24,Banana Strudel Choco,Reguler,5,300000,4,24,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-24,Banana Strudel Choco Cheese,Reguler,5,350000,4,24,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-25,Banana Cake Pcs,Reguler,40,140000,5,25,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-25,Banana Strudel Choco Cheese,Reguler,2,140000,5,25,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-26,Banana Strudel Choco,Reguler,5,300000,6,26,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-26,Banana Strudel Choco Cheese,Reguler,1,70000,6,26,7,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-27,Banana Strudel Choco,Reguler,4,240000,0,27,7,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-07-27,Banana Strudel Choco Cheese,Reguler,1,70000,0,27,7,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-07-27,Banana Pudding Original,Reguler,6,180000,0,27,7,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-07-27,Banana Pudding Brownies,Reguler,3,120000,0,27,7,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-07-27,Banana Pudding Ube,Reguler,2,70000,0,27,7,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-07-27,Banana Cake Choco,Reguler,2,160000,0,27,7,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-07-28,Banana Nugget Tiramisu Chocochip,Reguler,1,27000,1,28,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-28,Banana Nugget Vanilla,Reguler,5,100000,1,28,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-28,Banana Strudel Choco Cheese,Reguler,4,280000,1,28,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-29,Banana Strudel Choco,Reguler,5,300000,2,29,7,0,0,0,Purnama,1,0,0,1,Purnama
+2026-07-29,Banana Strudel Choco Cheese,Reguler,2,140000,2,29,7,0,0,0,Purnama,1,0,0,1,Purnama
+2026-07-30,Banana Strudel Cheese Nutella,Reguler,2,180000,3,30,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-30,Banana Strudel Choco,Reguler,3,180000,3,30,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-30,Banana Strudel Choco Cheese,Reguler,3,210000,3,30,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-31,Banana Strudel Choco,Reguler,5,300000,4,31,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-07-31,Banana Strudel Choco Cheese,Reguler,1,70000,4,31,7,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-01,Banana Nugget Palm Sugar,Reguler,2,40000,5,1,8,1,0,0,Tumpek Krulut,1,0,0,1,Tumpek Krulut
+2026-08-01,Banana Strudel Choco Cheese,Reguler,2,140000,5,1,8,1,0,0,Tumpek Krulut,1,0,0,1,Tumpek Krulut
+2026-08-03,Banana Strudel Choco,Reguler,2,120000,0,3,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-03,Banana Strudel Cheese Nutella,Reguler,1,90000,0,3,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-04,Banana Nugget Greentea Oreo,Reguler,1,30000,1,4,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-04,Banana Strudel Choco Cheese,Reguler,5,350000,1,4,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-04,Banana Strudel Peanut Nutella,Reguler,2,190000,1,4,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-05,Banana Cake Choco,Reguler,2,160000,2,5,8,0,0,0,Buda Wage Merakih,1,0,0,1,Buda Wage Merakih
+2026-08-05,Banana Cake Original,Reguler,1,60000,2,5,8,0,0,0,Buda Wage Merakih,1,0,0,1,Buda Wage Merakih
+2026-08-05,Banana Strudel Choco,Reguler,3,180000,2,5,8,0,0,0,Buda Wage Merakih,1,0,0,1,Buda Wage Merakih
+2026-08-05,Banana Strudel Choco Cheese,Reguler,2,140000,2,5,8,0,0,0,Buda Wage Merakih,1,0,0,1,Buda Wage Merakih
+2026-08-05,Banana Strudel Peanut Nutella,Reguler,2,190000,2,5,8,0,0,0,Buda Wage Merakih,1,0,0,1,Buda Wage Merakih
+2026-08-06,Banana Strudel Cheese Nutella,Reguler,3,270000,3,6,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-06,Banana Strudel Choco,Reguler,1,60000,3,6,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-06,Banana Strudel Peanut Nutella,Reguler,1,95000,3,6,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-07,Banana Strudel Choco Cheese,Reguler,2,140000,4,7,8,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-08-07,Banana Pudding Ube,Reguler,1,35000,4,7,8,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-08-07,Banana Pudding Original,Reguler,2,60000,4,7,8,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-08-07,Banana Strudel Choco,Reguler,2,120000,4,7,8,0,0,0,Hari Bhatara Sri,1,0,0,1,Hari Bhatara Sri
+2026-08-08,Banana Strudel Cheese Nutella,Reguler,2,180000,5,8,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-08,Banana Strudel Choco,Reguler,4,240000,5,8,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-08,Banana Strudel Choco Cheese,Reguler,1,70000,5,8,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-08,Banana Strudel Peanut Nutella,Reguler,3,285000,5,8,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-10,Banana Cake Choco,Reguler,1,80000,0,10,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-10,Banana Strudel Cheese Nutella,Reguler,2,180000,0,10,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-10,Banana Strudel Choco,Reguler,1,60000,0,10,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-10,Banana Strudel Choco Cheese,Reguler,4,280000,0,10,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-10,Banana Strudel Peanut Nutella,Reguler,2,190000,0,10,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-11,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,2,162000,1,11,8,0,0,0,Anggara Kasih Tambir | Kajeng Kliwon Uwudan,1,0,0,1,Anggara Kasih Tambir | Kajeng Kliwon Uwudan
+2026-08-11,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,3,243000,1,11,8,0,0,0,Anggara Kasih Tambir | Kajeng Kliwon Uwudan,1,0,0,1,Anggara Kasih Tambir | Kajeng Kliwon Uwudan
+2026-08-11,Banana Cake Pcs,Reguler,100,350000,1,11,8,0,0,0,Anggara Kasih Tambir | Kajeng Kliwon Uwudan,1,0,0,1,Anggara Kasih Tambir | Kajeng Kliwon Uwudan
+2026-08-11,Banana Strudel Choco,Reguler,1,60000,1,11,8,0,0,0,Anggara Kasih Tambir | Kajeng Kliwon Uwudan,1,0,0,1,Anggara Kasih Tambir | Kajeng Kliwon Uwudan
+2026-08-12,Banana Cake Original,Reguler,1,60000,2,12,8,0,0,0,Tilem,1,0,0,1,Tilem
+2026-08-12,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,3,243000,2,12,8,0,0,0,Tilem,1,0,0,1,Tilem
+2026-08-12,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar,Promo/Hampers,1,81000,2,12,8,0,0,0,Tilem,1,0,0,1,Tilem
+2026-08-13,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,7,567000,3,13,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-13,Banana Strudel Palm Cinnamon,Reguler,1,55000,3,13,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-14,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,1,81000,4,14,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-14,Banana Strudel Choco Cheese,Reguler,3,210000,4,14,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-14,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,3,243000,4,14,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-14,Banana Strudel Cheese Nutella,Reguler,3,270000,4,14,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-14,Banana Strudel Choco,Reguler,2,120000,4,14,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-15,Banana Strudel Choco,Reguler,1,60000,5,15,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-15,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,4,324000,5,15,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-15,Banana Strudel Cheese Nutella,Reguler,1,90000,5,15,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-15,Banana Strudel Peanut Nutella,Reguler,3,285000,5,15,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-17,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar,Promo/Hampers,1,81000,0,17,8,0,1,0,Hari Kemerdekaan RI,1,0,0,0,Tidak ada rerainan
+2026-08-17,Banana Strudel Palm Cinnamon,Reguler,1,55000,0,17,8,0,1,0,Hari Kemerdekaan RI,1,0,0,0,Tidak ada rerainan
+2026-08-17,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,1,81000,0,17,8,0,1,0,Hari Kemerdekaan RI,1,0,0,0,Tidak ada rerainan
+2026-08-17,Banana Nugget Tiramisu Original,Reguler,1,20000,0,17,8,0,1,0,Hari Kemerdekaan RI,1,0,0,0,Tidak ada rerainan
+2026-08-17,Banana Nugget Original,Reguler,1,15000,0,17,8,0,1,0,Hari Kemerdekaan RI,1,0,0,0,Tidak ada rerainan
+2026-08-18,Banana Strudel Cheese Nutella,Reguler,2,180000,1,18,8,0,0,0,Anggara Paing Medangkungan,1,0,0,1,Anggara Paing Medangkungan
+2026-08-18,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,1,81000,1,18,8,0,0,0,Anggara Paing Medangkungan,1,0,0,1,Anggara Paing Medangkungan
+2026-08-18,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,3,243000,1,18,8,0,0,0,Anggara Paing Medangkungan,1,0,0,1,Anggara Paing Medangkungan
+2026-08-18,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar,Promo/Hampers,2,162000,1,18,8,0,0,0,Anggara Paing Medangkungan,1,0,0,1,Anggara Paing Medangkungan
+2026-08-19,Banana Cake Cheese,Reguler,1,80000,2,19,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-19,Banana Cake Choco,Reguler,1,80000,2,19,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-19,Banana Strudel Choco Cheese,Reguler,4,280000,2,19,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-19,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,3,243000,2,19,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-19,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,3,243000,2,19,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-19,Banana Strudel Peanut Nutella,Reguler,2,190000,2,19,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-20,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,5,405000,3,20,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-20,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar,Promo/Hampers,1,81000,3,20,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-20,Banana Strudel Choco Cheese,Reguler,5,350000,3,20,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-21,Banana Pudding Original,Reguler,9,270000,4,21,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-21,Banana Strudel Cheese Nutella,Reguler,2,180000,4,21,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-21,Banana Strudel Choco Cheese,Reguler,1,70000,4,21,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-21,Banana Strudel Peanut Nutella,Reguler,1,95000,4,21,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-22,Banana Strudel Choco Cheese,Reguler,2,140000,5,22,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-22,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,2,162000,5,22,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-22,Banana Strudel Peanut Nutella,Reguler,3,271000,5,22,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-24,Banana Cake Original,Reguler,2,120000,0,24,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-24,Banana Strudel Choco,Reguler,3,180000,0,24,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-24,Banana Strudel Choco Cheese,Reguler,1,70000,0,24,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-25,Banana Strudel Cheese Nutella,Reguler,2,180000,1,25,8,0,1,0,Maulid Nabi Muhammad SAW,1,0,0,0,Tidak ada rerainan
+2026-08-26,Banana Strudel Palm Cinnamon,Reguler,2,110000,2,26,8,0,0,0,Kajeng Kliwon Enyitan | Buda Keliwon Matal,1,0,0,1,Kajeng Kliwon Enyitan | Buda Keliwon Matal
+2026-08-26,Banana Strudel Choco,Reguler,3,180000,2,26,8,0,0,0,Kajeng Kliwon Enyitan | Buda Keliwon Matal,1,0,0,1,Kajeng Kliwon Enyitan | Buda Keliwon Matal
+2026-08-26,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,3,243000,2,26,8,0,0,0,Kajeng Kliwon Enyitan | Buda Keliwon Matal,1,0,0,1,Kajeng Kliwon Enyitan | Buda Keliwon Matal
+2026-08-26,Banana Strudel Peanut Nutella,Reguler,2,190000,2,26,8,0,0,0,Kajeng Kliwon Enyitan | Buda Keliwon Matal,1,0,0,1,Kajeng Kliwon Enyitan | Buda Keliwon Matal
+2026-08-27,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,8,648000,3,27,8,0,0,0,Purnama,1,0,0,1,Purnama
+2026-08-28,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,10,810000,4,28,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-28,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,1,81000,4,28,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-29,Banana Cake Original,Reguler,1,60000,5,29,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-29,Banana Strudel Choco Cheese,Reguler,4,280000,5,29,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-29,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,3,243000,5,29,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-29,Banana Strudel Choco Cheese - Banana Nugget Vanilla,Promo/Hampers,2,162000,5,29,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-29,Banana Strudel Palm Cinnamon - Banana Nugget Tiramisu & Palm Sugar,Promo/Hampers,2,162000,5,29,8,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-31,Banana Strudel Choco,Reguler,2,120000,0,31,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-08-31,Banana Strudel Choco Cheese - Banana Nugget Choco,Promo/Hampers,3,243000,0,31,8,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-02,Banana Cake Cheese,Reguler,1,80000,2,2,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-02,Banana Strudel Cheese Nutella,Reguler,4,360000,2,2,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-02,Banana Strudel Choco,Reguler,8,480000,2,2,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-02,Banana Strudel Choco Cheese,Reguler,7,490000,2,2,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-03,Banana Strudel Peanut Nutella,Reguler,1,90000,3,3,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-03,Banana Strudel Choco Cheese,Reguler,1,70000,3,3,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-03,Banana Nugget Vanilla Oreo,Reguler,1,27000,3,3,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-03,Banana Nugget Palm Sugar,Reguler,1,20000,3,3,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-03,Banana Strudel Cheese Nutella,Reguler,2,180000,3,3,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-04,Banana Cake Cheese,Reguler,1,80000,4,4,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-04,Banana Pudding Original,Reguler,2,70000,4,4,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-04,Banana Strudel Choco,Reguler,3,180000,4,4,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-04,Banana Strudel Choco Cheese,Reguler,3,210000,4,4,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-05,Banana Cake Pcs,Reguler,60,210000,5,5,9,1,0,0,Tumpek Kandang,1,0,0,1,Tumpek Kandang
+2026-09-07,Banana Nugget Choco Almond,Reguler,1,30000,0,7,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-07,Banana Strudel Cheese Nutella,Reguler,2,180000,0,7,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-07,Banana Strudel Choco,Reguler,5,300000,0,7,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-07,Banana Strudel Choco Cheese,Reguler,2,140000,0,7,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-08,Banana Strudel Choco Cheese,Reguler,4,280000,1,8,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-08,Banana Strudel Peanut Nutella,Reguler,1,95000,1,8,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-08,Banana Strudel Choco,Reguler,3,180000,1,8,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-08,Banana Nugget Tiramisu Almond,Reguler,1,30000,1,8,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-08,Banana Strudel Cheese Nutella,Reguler,1,90000,1,8,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-08,Banana Nugget Palm Sugar,Reguler,2,40000,1,8,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-09,Banana Cake Choco,Reguler,1,80000,2,9,9,0,0,0,Buda Wage Menail,1,0,0,1,Buda Wage Menail
+2026-09-09,Banana Cake Original,Reguler,3,180000,2,9,9,0,0,0,Buda Wage Menail,1,0,0,1,Buda Wage Menail
+2026-09-09,Banana Strudel Cheese Nutella,Reguler,2,180000,2,9,9,0,0,0,Buda Wage Menail,1,0,0,1,Buda Wage Menail
+2026-09-10,Banana Nugget Palm Sugar,Reguler,2,40000,3,10,9,0,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-09-10,Banana Pudding Original,Reguler,9,315000,3,10,9,0,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-09-10,Banana Strudel Cheese Nutella,Reguler,2,180000,3,10,9,0,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-09-10,Banana Strudel Choco,Reguler,2,120000,3,10,9,0,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-09-10,Banana Strudel Choco Cheese,Reguler,2,140000,3,10,9,0,0,0,Kajeng Kliwon Uwudan,1,0,0,1,Kajeng Kliwon Uwudan
+2026-09-11,Banana Nugget Choco Cheese,Reguler,2,54000,4,11,9,0,0,0,Tilem,1,0,0,1,Tilem
+2026-09-11,Banana Strudel Choco,Reguler,4,240000,4,11,9,0,0,0,Tilem,1,0,0,1,Tilem
+2026-09-14,Banana Strudel Choco Cheese,Reguler,4,280000,0,14,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-14,Banana Strudel Choco,Reguler,1,60000,0,14,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-14,Banana Nugget Tiramisu Chocochip,Reguler,2,54000,0,14,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-14,Banana Nugget Greentea,Reguler,1,20000,0,14,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-14,Banana Strudel Cheese Nutella,Reguler,3,270000,0,14,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-15,Banana Cake Original,Reguler,2,120000,1,15,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-15,Banana Nugget Choco Oreo,Reguler,2,54000,1,15,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-15,Banana Strudel Choco,Reguler,3,180000,1,15,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-16,Banana Strudel Cheese Nutella,Reguler,6,540000,2,16,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-16,Banana Strudel Choco,Reguler,1,60000,2,16,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-16,Banana Strudel Peanut Nutella,Reguler,2,190000,2,16,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-17,Banana Strudel Cheese Nutella,Reguler,2,180000,3,17,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-17,Banana Strudel Choco,Reguler,5,300000,3,17,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-17,Banana Strudel Choco Cheese,Reguler,1,70000,3,17,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-18,Banana Strudel Peanut Nutella,Reguler,1,95000,4,18,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-18,Banana Strudel Choco Cheese,Reguler,2,140000,4,18,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-18,Banana Strudel Choco,Reguler,2,120000,4,18,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-18,Banana Strudel Cheese Nutella,Reguler,2,180000,4,18,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-19,Banana Nugget Tiramisu,Reguler,2,40000,5,19,9,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-19,Banana Strudel Choco,Reguler,2,120000,5,19,9,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-21,Banana Strudel Cheese Nutella,Reguler,3,270000,0,21,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-21,Banana Strudel Choco,Reguler,6,360000,0,21,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-22,Banana Strudel Cheese Nutella,Reguler,3,270000,1,22,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-22,Banana Strudel Choco,Reguler,3,180000,1,22,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-25,Banana Cake Choco,Reguler,1,80000,4,25,9,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-09-25,Banana Nugget Vanilla,Reguler,1,20000,4,25,9,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-09-25,Banana Strudel Choco,Reguler,2,140000,4,25,9,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-09-25,Banana Strudel Peanut Nutella,Reguler,1,90000,4,25,9,0,0,0,Kajeng Kliwon Enyitan,1,0,0,1,Kajeng Kliwon Enyitan
+2026-09-26,Banana Strudel Peanut Nutella,Reguler,1,95000,5,26,9,1,0,0,Purnama,1,0,0,1,Purnama
+2026-09-26,Banana Strudel Choco Cheese,Reguler,1,70000,5,26,9,1,0,0,Purnama,1,0,0,1,Purnama
+2026-09-26,Banana Strudel Choco,Reguler,3,180000,5,26,9,1,0,0,Purnama,1,0,0,1,Purnama
+2026-09-28,Banana Cake Pcs,Reguler,40,140000,0,28,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-28,Banana Strudel Choco,Reguler,1,60000,0,28,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-28,Banana Strudel Choco Cheese,Reguler,1,70000,0,28,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-28,Banana Strudel Peanut Nutella,Reguler,3,285000,0,28,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-29,Banana Strudel Choco,Reguler,2,120000,1,29,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-09-29,Banana Strudel Choco Cheese,Reguler,5,350000,1,29,9,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-01,Banana Cake Original,Reguler,1,60000,3,1,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-01,Banana Strudel Cheese Nutella,Reguler,2,180000,3,1,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-01,Banana Strudel Choco,Reguler,2,120000,3,1,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-01,Banana Strudel Choco Cheese,Reguler,6,420000,3,1,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-02,Banana Strudel Cheese Nutella,Reguler,6,540000,4,2,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-02,Banana Strudel Choco Cheese,Reguler,1,70000,4,2,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-03,Banana Strudel Choco Cheese,Reguler,3,210000,5,3,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-03,Banana Strudel Choco,Reguler,6,360000,5,3,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-04,Banana Cake Original,Reguler,1,60000,6,4,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-04,Banana Strudel Choco Cheese,Reguler,2,140000,6,4,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-04,Banana Cake Cheese,Reguler,1,80000,6,4,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-06,Banana Cake Cream Cheese,Reguler,1,105000,1,6,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-06,Banana Cake Nutella,Reguler,1,100000,1,6,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-06,Banana Strudel Choco,Reguler,1,60000,1,6,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-06,Banana Strudel Choco Cheese Half,Reguler,1,35000,1,6,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-06,Half & Bite,Promo/Hampers,3,150000,1,6,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-06,October Duo,Promo/Hampers,1,60000,1,6,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,October Duo,Promo/Hampers,2,120000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,Half Size Party,Promo/Hampers,1,155000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,Half & Bite,Promo/Hampers,3,150000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,Banana Strudel Choco Cheese,Reguler,2,140000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,Banana Strudel Peanut Nutella Half,Reguler,2,100000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,Banana Strudel Cheese Nutella Half,Reguler,1,45000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,Banana Cake Nutella,Reguler,2,200000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,Banana Cake Almond Chocochip,Reguler,1,85000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-07,Banana Strudel Choco,Reguler,2,120000,2,7,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-08,Banana Cake Almond Chocochip,Reguler,1,85000,3,8,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-08,Banana Cake Cream Cheese,Reguler,2,210000,3,8,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-08,Banana Cake Nutella,Reguler,2,200000,3,8,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-08,Banana Strudel Choco Cheese,Reguler,4,280000,3,8,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-08,Banana Strudel Choco Cheese Half,Reguler,2,70000,3,8,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-08,Banana Strudel Choco Half,Reguler,3,90000,3,8,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-08,Half Size Party,Promo/Hampers,1,155000,3,8,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-08,October Duo,Promo/Hampers,3,180000,3,8,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-09,Half & Bite,Promo/Hampers,2,100000,4,9,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-09,Banana Strudel Peanut Nutella,Reguler,2,190000,4,9,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-09,Banana Cake Pcs,Reguler,40,140000,4,9,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-09,Banana Cake Cream Cheese,Reguler,2,220000,4,9,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-09,Banana Cake Almond Chocochip,Reguler,3,270000,4,9,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-09,Banana Cake Nutella,Reguler,1,105000,4,9,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-10,Banana Cake Almond Chocochip,Reguler,1,90000,5,10,10,1,0,0,Kajeng Kliwon Uwudan | Tumpek Wayang,1,0,0,1,Kajeng Kliwon Uwudan | Tumpek Wayang
+2026-10-10,Banana Pudding Original,Reguler,3,105000,5,10,10,1,0,0,Kajeng Kliwon Uwudan | Tumpek Wayang,1,0,0,1,Kajeng Kliwon Uwudan | Tumpek Wayang
+2026-10-10,Banana Strudel Cheese Nutella Half,Reguler,2,90000,5,10,10,1,0,0,Kajeng Kliwon Uwudan | Tumpek Wayang,1,0,0,1,Kajeng Kliwon Uwudan | Tumpek Wayang
+2026-10-10,Banana Strudel Choco Cheese,Reguler,4,280000,5,10,10,1,0,0,Kajeng Kliwon Uwudan | Tumpek Wayang,1,0,0,1,Kajeng Kliwon Uwudan | Tumpek Wayang
+2026-10-12,Banana Cake Cream Cheese,Reguler,3,330000,0,12,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-12,Half & Bite,Promo/Hampers,1,50000,0,12,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-12,October Duo,Promo/Hampers,7,420000,0,12,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-13,Banana Strudel Choco Cheese,Reguler,3,210000,1,13,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-13,October Duo,Promo/Hampers,2,120000,1,13,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-13,Banana Strudel Cheese Nutella Half,Reguler,1,35000,1,13,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-13,Banana Cake Pcs,Reguler,60,210000,1,13,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-13,Banana Cake Nutella,Reguler,3,315000,1,13,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-14,Banana Strudel Choco,Reguler,2,120000,2,14,10,0,0,0,Buda Wage Kulawu,1,0,0,1,Buda Wage Kulawu
+2026-10-14,Half & Bite,Promo/Hampers,3,150000,2,14,10,0,0,0,Buda Wage Kulawu,1,0,0,1,Buda Wage Kulawu
+2026-10-14,Half Size Party,Promo/Hampers,1,155000,2,14,10,0,0,0,Buda Wage Kulawu,1,0,0,1,Buda Wage Kulawu
+2026-10-14,October Duo,Promo/Hampers,1,60000,2,14,10,0,0,0,Buda Wage Kulawu,1,0,0,1,Buda Wage Kulawu
+2026-10-15,Banana Strudel Cheese Nutella Half,Reguler,2,90000,3,15,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-15,Banana Strudel Choco Half,Reguler,4,120000,3,15,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-15,Banana Strudel Peanut Nutella,Reguler,2,190000,3,15,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-15,Half Size Party,Promo/Hampers,2,310000,3,15,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-15,October Duo,Promo/Hampers,2,120000,3,15,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-17,Banana Strudel Choco Cheese,Reguler,7,490000,5,17,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-17,Half & Bite,Promo/Hampers,2,100000,5,17,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-17,Banana Strudel Choco,Reguler,2,120000,5,17,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-17,October Duo,Promo/Hampers,3,180000,5,17,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-19,Banana Strudel Peanut Nutella Half,Reguler,1,50000,0,19,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-19,Banana Strudel Choco,Reguler,2,120000,0,19,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-19,Banana Strudel Choco Cheese,Reguler,3,210000,0,19,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-19,Banana Cake Nutella,Reguler,1,105000,0,19,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-19,Banana Strudel Cheese Nutella Half,Reguler,1,45000,0,19,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-19,Banana Cake Cream Cheese,Reguler,1,110000,0,19,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-20,Banana Strudel Choco,Reguler,2,120000,1,20,10,0,0,0,Anggara Kasih Dukut,1,0,0,1,Anggara Kasih Dukut
+2026-10-20,Banana Strudel Choco Cheese,Reguler,2,140000,1,20,10,0,0,0,Anggara Kasih Dukut,1,0,0,1,Anggara Kasih Dukut
+2026-10-20,Half & Bite,Promo/Hampers,1,50000,1,20,10,0,0,0,Anggara Kasih Dukut,1,0,0,1,Anggara Kasih Dukut
+2026-10-20,October Duo,Promo/Hampers,2,120000,1,20,10,0,0,0,Anggara Kasih Dukut,1,0,0,1,Anggara Kasih Dukut
+2026-10-21,Banana Cake Cream Cheese,Reguler,1,110000,2,21,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-21,Banana Cake Original,Reguler,1,60000,2,21,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-21,Banana Nugget Choco Cheese,Reguler,1,27000,2,21,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-21,Banana Strudel Choco,Reguler,3,180000,2,21,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-21,Banana Strudel Choco Cheese,Reguler,2,140000,2,21,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-21,October Duo,Promo/Hampers,2,120000,2,21,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-22,October Duo,Promo/Hampers,2,120000,3,22,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-22,Half & Bite,Promo/Hampers,7,350000,3,22,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-22,Banana Strudel Cheese Nutella,Reguler,1,95000,3,22,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-22,Banana Strudel Choco,Reguler,1,60000,3,22,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-22,Banana Strudel Choco Cheese,Reguler,3,210000,3,22,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-23,Banana Cake Almond Chocochip,Reguler,1,90000,4,23,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-23,Banana Cake Nutella,Reguler,2,210000,4,23,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-23,Banana Nugget Greentea,Reguler,1,20000,4,23,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-23,Banana Strudel Cheese Nutella,Reguler,1,90000,4,23,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-23,Banana Strudel Peanut Nutella Half,Reguler,4,200000,4,23,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-23,Half & Bite,Promo/Hampers,2,100000,4,23,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-23,October Duo,Promo/Hampers,3,180000,4,23,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-24,Half & Bite,Promo/Hampers,2,100000,5,24,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-24,Banana Strudel Choco Cheese Half,Reguler,4,140000,5,24,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-24,October Duo,Promo/Hampers,3,180000,5,24,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-24,Banana Cake Pcs,Reguler,100,350000,5,24,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-24,Banana Cake Original,Reguler,1,60000,5,24,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-24,Banana Strudel Cheese Nutella Half,Reguler,1,45000,5,24,10,1,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-25,Banana Strudel Cheese Nutella Half,Reguler,1,45000,6,25,10,1,0,0,Kajeng Kliwon Pamelastali | Purnama,1,0,0,1,Kajeng Kliwon Pamelastali | Purnama
+2026-10-25,Banana Strudel Peanut Nutella Half,Reguler,1,50000,6,25,10,1,0,0,Kajeng Kliwon Pamelastali | Purnama,1,0,0,1,Kajeng Kliwon Pamelastali | Purnama
+2026-10-25,Half & Bite,Promo/Hampers,2,100000,6,25,10,1,0,0,Kajeng Kliwon Pamelastali | Purnama,1,0,0,1,Kajeng Kliwon Pamelastali | Purnama
+2026-10-25,Half Size Party,Promo/Hampers,1,155000,6,25,10,1,0,0,Kajeng Kliwon Pamelastali | Purnama,1,0,0,1,Kajeng Kliwon Pamelastali | Purnama
+2026-10-25,October Duo,Promo/Hampers,6,360000,6,25,10,1,0,0,Kajeng Kliwon Pamelastali | Purnama,1,0,0,1,Kajeng Kliwon Pamelastali | Purnama
+2026-10-26,Banana Strudel Cheese Nutella,Reguler,2,180000,0,26,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-26,Banana Strudel Choco,Reguler,4,240000,0,26,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-26,Banana Strudel Choco Cheese,Reguler,5,350000,0,26,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-26,Half & Bite,Promo/Hampers,1,50000,0,26,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-26,October Duo,Promo/Hampers,2,120000,0,26,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-27,October Duo,Promo/Hampers,6,360000,1,27,10,0,0,0,Paid-Paidan,1,0,0,1,Paid-Paidan
+2026-10-27,Banana Nugget Tiramisu Almond,Reguler,1,30000,1,27,10,0,0,0,Paid-Paidan,1,0,0,1,Paid-Paidan
+2026-10-27,Half & Bite,Promo/Hampers,4,200000,1,27,10,0,0,0,Paid-Paidan,1,0,0,1,Paid-Paidan
+2026-10-27,Banana Cake Nutella,Reguler,2,210000,1,27,10,0,0,0,Paid-Paidan,1,0,0,1,Paid-Paidan
+2026-10-27,Banana Nugget Choco Cheese,Reguler,2,54000,1,27,10,0,0,0,Paid-Paidan,1,0,0,1,Paid-Paidan
+2026-10-28,Banana Cake Almond Chocochip,Reguler,2,180000,2,28,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-28,Banana Cake Nutella,Reguler,2,210000,2,28,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-28,Banana Strudel Cheese Nutella Half,Reguler,1,45000,2,28,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-28,Banana Strudel Choco Cheese,Reguler,2,140000,2,28,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-28,Half & Bite,Promo/Hampers,4,200000,2,28,10,0,0,0,Tidak ada event,0,0,0,0,Tidak ada rerainan
+2026-10-29,October Duo,Promo/Hampers,5,300000,3,29,10,0,0,0,Hari Patetegan,1,0,0,1,Hari Patetegan
+2026-10-29,Half & Bite,Promo/Hampers,1,50000,3,29,10,0,0,0,Hari Patetegan,1,0,0,1,Hari Patetegan
+2026-10-29,Banana Strudel Choco Cheese,Reguler,2,140000,3,29,10,0,0,0,Hari Patetegan,1,0,0,1,Hari Patetegan
+2026-10-29,Banana Strudel Cheese Nutella,Reguler,2,180000,3,29,10,0,0,0,Hari Patetegan,1,0,0,1,Hari Patetegan
+2026-10-30,Half & Bite,Promo/Hampers,2,100000,4,30,10,0,0,0,Hari Pangredanaan,1,0,0,1,Hari Pangredanaan
+2026-10-30,Banana Cake Almond Chocochip,Reguler,1,90000,4,30,10,0,0,0,Hari Pangredanaan,1,0,0,1,Hari Pangredanaan
+2026-10-30,Banana Cake Cream Cheese,Reguler,1,110000,4,30,10,0,0,0,Hari Pangredanaan,1,0,0,1,Hari Pangredanaan
+2026-10-30,Banana Nugget Choco Almond,Reguler,2,60000,4,30,10,0,0,0,Hari Pangredanaan,1,0,0,1,Hari Pangredanaan
+2026-10-30,Banana Nugget Vanilla Red Velvet,Reguler,1,25000,4,30,10,0,0,0,Hari Pangredanaan,1,0,0,1,Hari Pangredanaan
+2026-10-30,Banana Strudel Choco Cheese,Reguler,3,210000,4,30,10,0,0,0,Hari Pangredanaan,1,0,0,1,Hari Pangredanaan
+2026-10-30,October Duo,Promo/Hampers,1,60000,4,30,10,0,0,0,Hari Pangredanaan,1,0,0,1,Hari Pangredanaan
+2026-10-31,Half & Bite,Promo/Hampers,3,150000,5,31,10,1,0,1,Saraswati,1,0,0,0,Tidak ada rerainan
+2026-10-31,October Duo,Promo/Hampers,7,420000,5,31,10,1,0,1,Saraswati,1,0,0,0,Tidak ada rerainan
