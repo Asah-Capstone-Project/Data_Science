@@ -2,7 +2,8 @@
 
 **Project:** Optimalisasi Produksi UMKM Bananettes  
 **Team/Project ID:** A26-CS048  
-**Role:** Data Science (DS)
+**Role:** Data Science (DS)  
+**Live Dashboard:** [bananettes-analytics.streamlit.app](https://bananettes-analytics.streamlit.app/)
 
 ## Overview
 
@@ -140,7 +141,7 @@ Dataset hasil pembersihan dan *feature engineering* ini digunakan sebagai salah 
 
 ### 8. Interactive Dashboard
 
-Dashboard EDA dibangun menggunakan Streamlit pada `dashboard/dashboard.py` dengan membaca dataset bersih dari folder `Clean_doc/`. Fitur utama yang tersedia meliputi:
+Dashboard EDA dibangun menggunakan Streamlit pada `dashboard/dashboard.py` dengan membaca dataset bersih dari folder `Clean_doc/`, dan dapat diakses secara online melalui [bananettes-analytics.streamlit.app](https://bananettes-analytics.streamlit.app/). Fitur utama yang tersedia meliputi:
 
 - Filter interaktif berdasarkan rentang tanggal transaksi dan kategori pesanan (`Reguler`, `Promo/Hampers`, atau `Semua`).
 - Ringkasan metrik KPI (total terjual, total pendapatan, jumlah hari aktif, dan total *waste*).
