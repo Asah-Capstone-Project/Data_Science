@@ -1,0 +1,28 @@
+EVENT CALENDAR BANANETTES
+
+Periode:
+2026-11-01 sampai 2027-12-31
+
+Jumlah tanggal:
+426
+
+Jumlah tanggal libur nasional:
+19
+
+Jumlah tanggal event Bali utama:
+17
+
+Jumlah tanggal rerainan kecil:
+124
+
+Jumlah seluruh tanggal dengan event:
+152
+
+Struktur kolom:
+- tanggal
+- is_national_holiday
+- is_bali_event
+- is_bali_minor_event
+- is_event
+- event_name
+- bali_minor_event_name
